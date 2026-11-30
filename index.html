@@ -10,14 +10,14 @@
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
 <script>
   // old app links (#/page or #join=) still open the app
   if (/^#(\/|join=)/.test(location.hash)) location.replace('/app' + location.hash);
 </script>
 <style>
-:root{color-scheme:light;--bg:#f7f6f3;--card:#fff;--ink:#111;--ink2:#3b3b3b;--mute:#8a8a8a;--line:#e9e7e2;--acc:#D2362B;--soft:#fff1ec;--r:22px;--sh:0 1px 2px rgb(0 0 0/.04),0 18px 40px -24px rgb(0 0 0/.22);--h:"Outfit","Inter",system-ui,sans-serif;--b:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--hand:"Caveat",cursive;--two:#a3a09a;--dot:rgb(0 0 0/.045);--navbg:rgb(255 255 255/.82)}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e0e0f;--card:#18181a;--ink:#f3f1ec;--ink2:#c9c5bd;--mute:#8d887f;--line:#2a2a2d;--soft:rgba(232,73,61,.16);--acc:#E8493D;--two:#77736c;--dot:rgb(255 255 255/.05);--navbg:rgb(24 24 26/.8);--sh:0 1px 2px rgb(0 0 0/.4),0 18px 40px -24px rgb(0 0 0/.7)}}
+:root{color-scheme:light;--bg:#F4F0E8;--card:#FFFDF8;--ink:#1E1A15;--ink2:#3E382F;--mute:#857D70;--line:#E5DED1;--acc:#9B3423;--soft:#F6E9E3;--r:22px;--sh:0 1px 2px rgb(0 0 0/.04),0 18px 40px -24px rgb(0 0 0/.22);--h:"Newsreader",Georgia,serif;--b:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--hand:"Caveat",cursive;--two:#a3a09a;--dot:rgb(0 0 0/.045);--navbg:rgb(255 255 255/.82)}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#14120F;--card:#1D1A16;--ink:#f3f1ec;--ink2:#c9c5bd;--mute:#8d887f;--line:#2D2922;--soft:rgba(208,106,85,.16);--acc:#D06A55;--two:#77736c;--dot:rgb(255 255 255/.05);--navbg:rgb(24 24 26/.8);--sh:0 1px 2px rgb(0 0 0/.4),0 18px 40px -24px rgb(0 0 0/.7)}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--b);-webkit-font-smoothing:antialiased;overflow-x:hidden;background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:22px 22px}
 a{color:inherit}h1,h2,h3{font-family:var(--h);letter-spacing:-.035em;margin:0}
@@ -99,6 +99,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-si
 @media (max-width:860px){.nav-l{display:none}.types{grid-template-columns:1fr 1fr}.steps,.prices{grid-template-columns:1fr}.mock{grid-template-columns:1fr}.mock aside{display:none}.mock .bd{grid-template-columns:1fr 1fr}.mock .bd .col:nth-child(n+4){display:none}}
 @media (max-width:520px){.types{grid-template-columns:1fr}.hero{padding-top:40px}.nav-r .sec{display:none}.logo span{font-size:1rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+h1,h2,h3,.logo{font-weight:500 !important;letter-spacing:-.02em !important}h1{font-size:2rem}
 </style>
 </head>
 <body>

@@ -396,7 +396,7 @@ function setTheme(t) {
   localStorage.setItem('fd.theme', t);
   $('#themeIcon').innerHTML = `<use href="#i-${t === 'dark' ? 'sun' : 'moon'}"/>`;
   $('#themeLabel').textContent = t === 'dark' ? 'Light mode' : 'Dark mode';
-  $('meta[name=theme-color]').content = t === 'dark' ? '#101211' : '#F2F0EB';
+  $('meta[name=theme-color]').content = t === 'dark' ? '#14120F' : '#F4F0E8';
 }
 
 /* ---------- print ---------- */

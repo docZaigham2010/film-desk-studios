@@ -17,7 +17,7 @@ const PL_PALETTE = [
   ['Set', [['set', 'wall', 'Wall'], ['set', 'door', 'Door'], ['set', 'window', 'Window'], ['set', 'table', 'Table'], ['set', 'sofa', 'Sofa'], ['set', 'bed', 'Bed'], ['set', 'chair', 'Chair'], ['set', 'car', 'Car'], ['set', 'plant', 'Plant'], ['text', '', 'Label']]],
 ];
 const PL_KIND_LABEL = Object.fromEntries(PL_PALETTE.flatMap(g => g[1]).map(([t, k, l]) => [t + ':' + k, l]));
-const PL_ROLE_COLOR = { 'Key': '#E9A23B', 'Fill': '#7FA7E8', 'Back / rim': '#D2362B', 'Hair': '#C77DD8', 'Kicker': '#E86A3B', 'Background': '#5BBE84', 'Practical': '#F0C36A', 'Ambient': '#8F938F', 'Motivated': '#E9A23B', 'Special': '#3EC1C9' };
+const PL_ROLE_COLOR = { 'Key': '#E9A23B', 'Fill': '#7FA7E8', 'Back / rim': '#9B3423', 'Hair': '#C77DD8', 'Kicker': '#E86A3B', 'Background': '#5BBE84', 'Practical': '#F0C36A', 'Ambient': '#8F938F', 'Motivated': '#E9A23B', 'Special': '#3EC1C9' };
 const cctColor = k => k <= 3400 ? '#F2A64A' : k <= 4600 ? '#F5D7A0' : k <= 6000 ? '#F4F1E6' : '#BFD3FF';
 
 SEEDS.push(s => { s.plots = []; });
@@ -53,25 +53,25 @@ function plItem(it, p) {
     if (it.k === 'sun') g = `${plWedge(beam, 360, col, 0.13)}<g stroke="${rc}" stroke-width="5" stroke-linecap="round">${[-30, 0, 30].map(d => `<line x1="${Math.sin(rad(d)) * 30}" y1="${30}" x2="${Math.sin(rad(d)) * 30}" y2="-30" transform="rotate(${d})"/>`).join('')}</g><circle r="22" fill="${rc}"/>`;
     else {
       const body = it.k === 'panel' ? `<rect x="-26" y="-8" width="52" height="16" rx="3"/>` : it.k === 'softbox' ? `<path d="M-32 -6 L32 -6 L18 12 L-18 12 Z"/>` : it.k === 'tube' ? `<rect x="-40" y="-5" width="80" height="10" rx="5"/>` : it.k === 'practical' ? `<circle r="13"/>` : it.k === 'china' ? `<circle r="18"/>` : it.k === 'spot' ? `<path d="M-10 18 L10 18 L14 -14 L-14 -14 Z"/>` : `<path d="M-16 16 L16 16 L20 -10 L-20 -10 Z"/>`;
-      g = `${plWedge(beam, len, col)}<g fill="${rc}" stroke="#141414" stroke-width="2">${body}</g>`;
+      g = `${plWedge(beam, len, col)}<g fill="${rc}" stroke="#1E1A15" stroke-width="2">${body}</g>`;
     }
     g += `<text y="${it.k === 'sun' ? 48 : 40}" class="pl-t" transform="rotate(${-it.r})">${lab || esc((it.role || '').split(' ')[0])}${it.k !== 'sun' && it.watts ? ' ' + it.watts + 'W' : ''}</text>`;
   } else if (it.t === 'cam') {
     const fov = deg(2 * Math.atan(24.9 / 2 / (n(it.lens) || 35)));
-    g = `${plWedge(fov, 520, '#D2362B', 0.09)}<path d="M0 0 L${-Math.sin(rad(fov / 2)) * 520} ${-Math.cos(rad(fov / 2)) * 520} M0 0 L${Math.sin(rad(fov / 2)) * 520} ${-Math.cos(rad(fov / 2)) * 520}" stroke="#D2362B" stroke-width="1.5" stroke-dasharray="6 6" opacity=".6"/>
-      <rect x="-20" y="-12" width="40" height="30" rx="5" fill="#141414"/><path d="M-11 -12 L11 -12 L15 -26 L-15 -26 Z" fill="#141414"/><text y="8" class="pl-t inv" transform="rotate(${-it.r})">${lab || 'A'}</text><text y="46" class="pl-t" transform="rotate(${-it.r})">${n(it.lens) || 35}mm</text>`;
+    g = `${plWedge(fov, 520, '#9B3423', 0.09)}<path d="M0 0 L${-Math.sin(rad(fov / 2)) * 520} ${-Math.cos(rad(fov / 2)) * 520} M0 0 L${Math.sin(rad(fov / 2)) * 520} ${-Math.cos(rad(fov / 2)) * 520}" stroke="#9B3423" stroke-width="1.5" stroke-dasharray="6 6" opacity=".6"/>
+      <rect x="-20" y="-12" width="40" height="30" rx="5" fill="#1E1A15"/><path d="M-11 -12 L11 -12 L15 -26 L-15 -26 Z" fill="#1E1A15"/><text y="8" class="pl-t inv" transform="rotate(${-it.r})">${lab || 'A'}</text><text y="46" class="pl-t" transform="rotate(${-it.r})">${n(it.lens) || 35}mm</text>`;
   } else if (it.t === 'actor') {
     const c = S.cast.find(c => c.id === it.castId), nm = lab || (c ? c.character : 'Actor');
-    g = `<circle r="20" fill="#5B7BD8" stroke="#141414" stroke-width="2"/><path d="M-8 -17 L0 -30 L8 -17 Z" fill="#141414"/><text y="5" class="pl-t inv" transform="rotate(${-it.r})">${esc(initials(nm))}</text><text y="44" class="pl-t" transform="rotate(${-it.r})">${esc(nm)}</text>`;
+    g = `<circle r="20" fill="#5B7BD8" stroke="#1E1A15" stroke-width="2"/><path d="M-8 -17 L0 -30 L8 -17 Z" fill="#1E1A15"/><text y="5" class="pl-t inv" transform="rotate(${-it.r})">${esc(initials(nm))}</text><text y="44" class="pl-t" transform="rotate(${-it.r})">${esc(nm)}</text>`;
   } else if (it.t === 'arrow') {
     const L = n(it.len) || 200;
     g = it.k === 'dolly' ? `<g stroke="#8F938F" stroke-width="4"><line x1="-12" y1="0" x2="-12" y2="${-L}"/><line x1="12" y1="0" x2="12" y2="${-L}"/></g>${Array.from({ length: Math.floor(L / 30) + 1 }, (_, i) => `<line x1="-18" x2="18" y1="${-i * 30}" y2="${-i * 30}" stroke="#8F938F" stroke-width="2"/>`).join('')}<text x="26" y="${-L / 2}" class="pl-t" text-anchor="start">${lab || 'Dolly'}</text>`
       : `<line x1="0" y1="0" x2="0" y2="${-L + 16}" stroke="#5B7BD8" stroke-width="4" stroke-dasharray="10 7"/><path d="M-12 ${-L + 18} L0 ${-L} L12 ${-L + 18} Z" fill="#5B7BD8"/><text x="16" y="${-L / 2}" class="pl-t" text-anchor="start">${lab}</text>`;
   } else if (it.t === 'boom') {
-    g = `<line x1="0" y1="0" x2="0" y2="-110" stroke="#8F938F" stroke-width="4"/><rect x="-6" y="-130" width="12" height="26" rx="5" fill="#141414"/><circle r="12" fill="#8F938F"/><text y="34" class="pl-t" transform="rotate(${-it.r})">${lab || 'Boom'}</text>`;
+    g = `<line x1="0" y1="0" x2="0" y2="-110" stroke="#8F938F" stroke-width="4"/><rect x="-6" y="-130" width="12" height="26" rx="5" fill="#1E1A15"/><circle r="12" fill="#8F938F"/><text y="34" class="pl-t" transform="rotate(${-it.r})">${lab || 'Boom'}</text>`;
   } else if (it.t === 'grip') {
     const k = it.k;
-    g = k === 'flag' ? `<rect x="-40" y="-5" width="80" height="10" fill="#141414"/>` : k === 'frame' ? `<rect x="-70" y="-6" width="140" height="12" fill="#FFFFFF" fill-opacity=".55" stroke="#8F938F" stroke-dasharray="5 4" stroke-width="2"/>` : k === 'bounce' ? `<rect x="-55" y="-6" width="110" height="12" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="2"/>` : k === 'neg' ? `<rect x="-55" y="-6" width="110" height="12" fill="#141414" stroke="#444" stroke-width="2"/>` : k === 'gen' ? `<rect x="-34" y="-24" width="68" height="48" rx="6" fill="#3a3a3a"/><path d="M-6 -14 L6 -2 L-2 -2 L6 14 L-8 0 L0 0 Z" fill="#F0C36A"/>` : `<g stroke="#8F938F" stroke-width="3"><line x1="0" y1="0" x2="-18" y2="14"/><line x1="0" y1="0" x2="18" y2="14"/><line x1="0" y1="0" x2="0" y2="-20"/></g><circle r="4" fill="#8F938F"/>`;
+    g = k === 'flag' ? `<rect x="-40" y="-5" width="80" height="10" fill="#1E1A15"/>` : k === 'frame' ? `<rect x="-70" y="-6" width="140" height="12" fill="#FFFFFF" fill-opacity=".55" stroke="#8F938F" stroke-dasharray="5 4" stroke-width="2"/>` : k === 'bounce' ? `<rect x="-55" y="-6" width="110" height="12" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="2"/>` : k === 'neg' ? `<rect x="-55" y="-6" width="110" height="12" fill="#1E1A15" stroke="#444" stroke-width="2"/>` : k === 'gen' ? `<rect x="-34" y="-24" width="68" height="48" rx="6" fill="#3a3a3a"/><path d="M-6 -14 L6 -2 L-2 -2 L6 14 L-8 0 L0 0 Z" fill="#F0C36A"/>` : `<g stroke="#8F938F" stroke-width="3"><line x1="0" y1="0" x2="-18" y2="14"/><line x1="0" y1="0" x2="18" y2="14"/><line x1="0" y1="0" x2="0" y2="-20"/></g><circle r="4" fill="#8F938F"/>`;
     g += `<text y="${k === 'gen' ? 42 : 28}" class="pl-t" transform="rotate(${-it.r})">${lab || esc(PL_KIND_LABEL['grip:' + k].split(' ')[0])}</text>`;
   } else if (it.t === 'set') {
     const k = it.k, L = n(it.len) || 400;

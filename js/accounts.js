@@ -125,7 +125,7 @@ A['acc-plan'] = b => {
   b.disabled = true;
   payCall({ action: 'order', plan }).then(o => new Promise((ok, bad) => {
     const go = () => new window.Razorpay({
-      key: o.key, order_id: o.order_id, amount: o.amount, currency: o.currency, name: 'Film Desk Studios', description: o.name, prefill: { email: o.email || '' }, theme: { color: '#D2362B' },
+      key: o.key, order_id: o.order_id, amount: o.amount, currency: o.currency, name: 'Film Desk Studios', description: o.name, prefill: { email: o.email || '' }, theme: { color: '#9B3423' },
       handler: r => payCall({ action: 'verify', plan, order_id: r.razorpay_order_id, payment_id: r.razorpay_payment_id, signature: r.razorpay_signature }).then(ok, bad),
       modal: { ondismiss: () => bad(new Error('closed')) },
     }).open();

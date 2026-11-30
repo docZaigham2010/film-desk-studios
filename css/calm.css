@@ -1,0 +1,157 @@
+/* ============ Calm edition: warm paper, an editorial serif for titles, a quiet sidebar.
+   Loaded last, so it sits on top of app.css, prepro.css and production.css. ============ */
+
+body{font-family:var(--sans);font-size:15px;letter-spacing:-.003em;
+  background:var(--bg) radial-gradient(1200px 600px at 100% -10%,color-mix(in srgb,var(--gold) 7%,transparent),transparent 60%) fixed}
+::selection{background:color-mix(in srgb,var(--accent) 22%,transparent)}
+
+/* ---------- type ---------- */
+.title-in,.lede,.ttl,.dlg h3,.hm-hi h1,.next b,.plan-p,.stat .sv,.sec-h h2,.empty b,.brand,.pj-t b{font-family:var(--serif)}
+.title-in{font-weight:500;letter-spacing:-.025em;line-height:1.02;font-size:clamp(38px,5.6vw,64px)}
+.lede{font-weight:400;letter-spacing:-.012em;line-height:1.28;font-size:clamp(22px,2.4vw,29px);max-width:760px}
+.lede .mut{font-style:italic;color:var(--muted)}
+.ttl{font-weight:500;font-size:20px;letter-spacing:-.01em}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.eyebrow i{width:6px;height:6px;background:var(--gold)}
+.hint{color:var(--muted)}
+.hero{padding:46px 0 26px}
+
+/* ---------- surfaces ---------- */
+.card{border-radius:22px;padding:18px 22px 14px;border:1px solid color-mix(in srgb,var(--line) 70%,transparent);box-shadow:var(--shadow)}
+.card-head{padding:2px 0 12px;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);margin-bottom:10px}
+.stat{border-radius:20px;border:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+.stat .sv{font-weight:500;font-size:30px;letter-spacing:-.02em}
+.stat .sl svg{color:var(--gold)}
+.stat:hover{box-shadow:0 0 0 1px var(--gold),var(--shadow)}
+
+/* ---------- controls: soft, with a press you can feel ---------- */
+.press{transition:transform .45s var(--spring),background .25s var(--ease),color .25s,box-shadow .25s,border-color .25s,opacity .2s}
+.press:active{transform:scale(.95);transition-duration:.09s}
+.btn{height:42px;font-weight:600;letter-spacing:.005em;background:var(--ink);color:var(--bg);
+  box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 6px 16px -8px rgba(30,26,21,.55)}
+.btn:hover{background:color-mix(in srgb,var(--ink) 88%,var(--accent))}
+.btn .dot{background:var(--accent);box-shadow:0 1px 0 rgba(255,255,255,.18) inset}
+.btn.ghost{background:var(--card);box-shadow:0 1px 2px rgba(60,44,25,.06)}
+.btn.ghost:hover{background:var(--soft)}
+.btn.danger{background:var(--accent)}
+.field{border-radius:14px;padding:11px 14px;background:color-mix(in srgb,var(--card) 70%,var(--bg))}
+.field:focus{border-color:color-mix(in srgb,var(--accent) 60%,var(--line));box-shadow:0 0 0 4px var(--accent-soft);background:var(--card)}
+.fchip{border-radius:999px;padding:7px 14px;background:var(--card);color:color-mix(in srgb,var(--ink) 70%,var(--muted))}
+.fchip:hover{border-color:color-mix(in srgb,var(--ink) 25%,var(--line))}
+.fchip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg{background:var(--soft);padding:4px;border:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+.seg button{padding:8px 16px;font-size:13.5px}
+.seg button.on{box-shadow:0 1px 2px rgba(60,44,25,.1),0 4px 10px -6px rgba(60,44,25,.25)}
+.ib:hover{background:var(--soft)}
+
+/* ---------- sidebar: fewer lines, calmer labels ---------- */
+.side{background:color-mix(in srgb,var(--bg) 60%,var(--card));border-right:1px solid var(--line);padding:20px 14px}
+.brand{font-weight:500;font-size:20px;letter-spacing:-.015em}
+.mark{border-radius:12px;background:var(--ink);color:var(--bg)}
+.cmdk-btn{border-radius:14px !important;box-shadow:none !important;border:1px solid var(--line) !important;background:var(--card) !important}
+.cmdk-btn span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nl{font-weight:500;color:color-mix(in srgb,var(--ink) 62%,var(--muted));border-radius:12px;padding:8px 10px}
+.nl svg{color:var(--muted)}
+.nl:hover{background:color-mix(in srgb,var(--soft) 80%,transparent)}
+.nl.on{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(60,44,25,.07),0 0 0 1px var(--line)}
+.nl.on svg{color:var(--accent)}
+.ng,.ngb .nlab{text-transform:none;letter-spacing:0;font-size:13px;font-weight:600;color:var(--ink)}
+.ngb .nlab{font-family:var(--serif);font-size:15.5px;font-weight:500}
+.pno{background:transparent !important;color:var(--muted) !important;border:1px solid var(--line);font-family:var(--serif);font-weight:500 !important}
+.pno.kit{border:0}
+.pp{background:var(--soft) !important}.pp i{background:var(--gold) !important}
+.pj-now{background:var(--card) !important;border:1px solid var(--line);box-shadow:0 1px 2px rgba(60,44,25,.05)}
+.pj-now .pj-t b{font-family:var(--serif);font-weight:500;font-size:15px}
+.sb{font-weight:500}
+
+/* ---------- next step: a quiet dark card, not a banner ---------- */
+.next{background:linear-gradient(160deg,#2A241D,#1C1813);color:#F2EBDD;border-radius:24px;padding:24px 26px;
+  box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 20px 40px -24px rgba(30,22,12,.7)}
+[data-theme=dark] .next{background:linear-gradient(160deg,#2B261F,#211D18);box-shadow:0 0 0 1px var(--line)}
+.next .eyebrow,.next .mut{color:rgba(242,235,221,.62)}
+.next .eyebrow i{background:var(--gold)}
+.next b{font-weight:500;font-size:clamp(22px,2.6vw,28px);letter-spacing:-.015em}
+.nx-go{border-radius:50%;background:var(--accent);box-shadow:0 1px 0 rgba(255,255,255,.2) inset}
+.next.done{background:var(--ok-soft);color:var(--ink);box-shadow:none}
+
+/* ---------- Home ---------- */
+.hm-hi h1{font-weight:500;font-size:clamp(40px,6vw,66px);letter-spacing:-.025em;line-height:1}
+.hm-eb{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--muted)}
+.hm-logo{font-family:var(--serif);font-weight:500;font-size:19px}
+.hm-logo b{font-weight:500}
+.pj{border-radius:22px;border:1px solid color-mix(in srgb,var(--line) 70%,transparent);padding:16px;transition:transform .45s var(--spring),box-shadow .3s}
+.pj:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(60,44,25,.06),0 18px 36px -20px rgba(60,44,25,.35)}
+.pj.cur{box-shadow:inset 0 0 0 1.5px var(--gold),var(--shadow)}
+.pj-t b{font-weight:500;font-size:19px;letter-spacing:-.01em}
+.pj-ic{background:var(--soft);color:var(--ink);border-radius:14px}
+.pj-new{border:1.5px dashed color-mix(in srgb,var(--muted) 40%,var(--line));background:transparent}
+.pj-new .pj-ic{background:var(--ink);color:var(--bg)}
+.pj-new:hover{background:var(--card)}
+.pj-dot{background:var(--ok)}
+
+/* section heading used on Home */
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:26px 2px 12px}
+.sec-h h2{font-weight:500;font-size:26px;letter-spacing:-.015em;margin:0}
+.sec-h p{margin:0;color:var(--muted);font-size:13.5px}
+
+/* ---------- plans ---------- */
+.plan{background:color-mix(in srgb,var(--soft) 70%,var(--card));border:1px solid color-mix(in srgb,var(--line) 70%,transparent);border-radius:20px;padding:18px}
+.plan.pick{background:var(--card);box-shadow:inset 0 0 0 1.5px var(--gold)}
+.plan-h b{font-family:var(--serif);font-weight:500;font-size:20px}
+.plan-p{font-weight:500;font-size:34px}
+.plan-tag.hot{background:color-mix(in srgb,var(--gold) 18%,transparent);color:color-mix(in srgb,var(--gold) 80%,var(--ink))}
+
+/* ---------- Share ---------- */
+.sh-form{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;padding:4px 0 6px}
+.sh-f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.sh-f.wide,.sh-foot{grid-column:1/-1}
+.sh-f .fl,.sh-form .fl{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.sh-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:8px}
+.sh-area{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:10px 10px 10px 14px;border-radius:16px;background:color-mix(in srgb,var(--soft) 55%,transparent);border:1px solid transparent;transition:background .25s,border-color .25s}
+.sh-area.on{background:var(--card);border-color:var(--line)}
+.sh-al{display:flex;flex-direction:column;min-width:0}
+.sh-al b{font-size:14.5px;font-weight:600}
+.sh-al span{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sh-lv{display:inline-flex;background:var(--soft);border-radius:999px;padding:3px;gap:2px;flex:none}
+.sh-lv button{border:0;background:transparent;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:600;color:var(--muted)}
+.sh-lv button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(60,44,25,.12)}
+.sh-lv button.on.edit{background:var(--ink);color:var(--bg)}
+.sh-lv button.on.view{color:color-mix(in srgb,var(--gold) 75%,var(--ink))}
+.sh-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:6px}
+.sh-foot .hint{font-size:13px;max-width:520px}
+.sh-person{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.sh-person:last-of-type{border-bottom:0}
+.sh-person em{color:var(--accent);font-style:normal;font-weight:600}
+.sh-msg{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0 4px;border-top:1px solid var(--line);margin-top:4px}
+.sh-with{margin-top:8px}
+.sh-rows{display:grid;gap:10px}
+.sh-row{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid color-mix(in srgb,var(--line) 70%,transparent);border-radius:20px;padding:12px 12px 12px 16px;box-shadow:var(--shadow)}
+.sh-row .acc-id b{font-family:var(--serif);font-weight:500;font-size:18px}
+.acc-av{background:color-mix(in srgb,var(--gold) 16%,transparent);color:color-mix(in srgb,var(--gold) 70%,var(--ink));font-family:var(--serif);font-weight:500}
+.pay-on{display:flex;align-items:center;gap:12px;padding:6px 0 14px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.pay-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 20%,transparent)}
+.pay-dot.live{background:var(--ok);box-shadow:0 0 0 4px var(--ok-soft)}
+
+/* ---------- dialogs and toasts ---------- */
+.dlg h3{font-weight:500;font-size:24px}
+#dlg{border-radius:26px !important}
+
+@media (max-width:760px){
+  .sh-form{grid-template-columns:1fr}
+  .sh-grid{grid-template-columns:1fr}
+  .sh-area{flex-wrap:wrap}
+  .hero{padding:26px 0 18px}
+  .card{padding:16px 16px 12px;border-radius:20px}
+  .sh-row{flex-wrap:wrap}.sh-row .btn{margin-left:auto}
+}
+@media (prefers-reduced-motion:reduce){.press,.pj{transition:none}.press:active{transform:none}}
+
+/* tab bars scroll sideways on small screens instead of being cut off */
+.seg{max-width:100%;overflow-x:auto;scrollbar-width:none}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:none}
+/* the Home top bar sits on the page, not on a separate band */
+.hm-top{background:color-mix(in srgb,var(--bg) 78%,transparent) !important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+/* the notice bubble hides fully when it is not showing */
+#toast{opacity:0;visibility:hidden;transition:transform .45s var(--spring),opacity .25s,visibility 0s .45s;background:#241F19;box-shadow:0 14px 30px -14px rgba(20,14,8,.6)}
+#toast.show{opacity:1;visibility:visible;transition:transform .45s var(--spring),opacity .2s}

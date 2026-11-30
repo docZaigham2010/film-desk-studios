@@ -193,7 +193,7 @@ function relSignDlg(id) {
   openDlg(`<h3>${esc(r.kind)} release</h3><div class="sub">${esc(S.meta.title || 'The film')} · ${esc(relName(r) || 'Name not set')}</div><p class="rel-txt">${esc(REL_TEXT[r.kind] || REL_TEXT.Talent)}</p>
     <div class="rel-pad"><canvas id="relC" width="1200" height="360"></canvas><span class="rel-line">Sign above the line</span></div>
     <div class="dlg-foot"><button class="btn ghost press" id="relClr">Clear</button><button class="btn plain press" id="relOk">${icon('check')}Signed, save it</button></div>`, { wide: true });
-  const c = $('#relC'), g = c.getContext('2d'); g.lineWidth = 5; g.lineCap = g.lineJoin = 'round'; g.strokeStyle = '#141414'; let last = null, ink = 0;
+  const c = $('#relC'), g = c.getContext('2d'); g.lineWidth = 5; g.lineCap = g.lineJoin = 'round'; g.strokeStyle = '#1E1A15'; let last = null, ink = 0;
   const pos = e => { const q = c.getBoundingClientRect(); return [(e.clientX - q.left) * c.width / q.width, (e.clientY - q.top) * c.height / q.height]; };
   c.addEventListener('pointerdown', e => { e.preventDefault(); try { c.setPointerCapture(e.pointerId); } catch {} last = pos(e); });
   c.addEventListener('pointermove', e => { if (!last) return; e.preventDefault(); const ce = e.getCoalescedEvents ? e.getCoalescedEvents() : []; for (const ev of (ce.length ? ce : [e])) { const p = pos(ev); g.beginPath(); g.moveTo(...last); g.lineTo(...p); g.stroke(); ink += Math.hypot(p[0] - last[0], p[1] - last[1]); last = p; } });

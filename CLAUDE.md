@@ -37,26 +37,29 @@ Production app for solo filmmakers. Live at https://film-desk.vercel.app. The la
   - Users paste their own keys (Higgsfield, fal, Replicate, Luma, Runway). Keys are stored only on the device, in localStorage `fd.ai.keys`.
   - Requests go through edge function `fd-gen`, which is signed-in users only and only calls fixed provider hosts.
   - The model list is `AIM` and has not been tested with real keys yet.
+- `js/share.js`: share a film by email, area by area (script, shots, schedule, money, people, places, kit, shoot, wrap). Server RPCs `fd_share_set/del/list`, `fd_shared_list`, `fd_proj_get/patch/stamp` check every read and save. Shared films save only changed parts and refresh every 12 s. Also the owner-only Payments tab (Razorpay keys) and the backup guard that stops an older device copy wiping a newer account copy.
 - `js/studio.js`: brief, planner, AI film desk, Home, touch ripple, and the safety guard (strips script tags from shared data and blocks `javascript:` links).
 - Other files are per area: prepro, shoot, people, team, maps, scout, walkie, writer, festivals, market, print and others.
 
 ## Supabase
-- Tables: `fd_spaces`, `fd_blobs`, `fd_auth_fails`, `fd_user_projects`, `fd_owners`, `fd_plans`, `fd_payments`. RLS is on.
+- Tables: `fd_spaces`, `fd_blobs`, `fd_auth_fails`, `fd_user_projects`, `fd_owners`, `fd_plans`, `fd_payments`, `fd_shares`, `fd_pay_config`. RLS is on; `fd_shares` and `fd_pay_config` are reached only through security-definer RPCs.
+- The Supabase project is shared with other apps. Only touch `fd_*` objects.
 - Edge functions: `fd-gen` (AI relay, verify_jwt + real-user check) and `fd-pay` (Razorpay orders/verify, replay-safe).
 - The edge function source is not in this repo; read it with the Supabase MCP `get_edge_function`.
 
 ## Rules for every change
-- **Version bump.** When you change any JS or CSS, bump `?v=N` on every asset in `app.html` AND the `fd-vN` cache name in `sw.js`. Currently v=16 / fd-v16.
+- **Version bump.** When you change any JS or CSS, bump `?v=N` on every asset in `app.html` AND the `fd-vN` cache name in `sw.js`. Currently v=17 / fd-v17.
 - **Deploy** from the repo root: `npx --yes vercel deploy --prod --yes`. Add `--force` if new files 404.
 - **Security headers and CSP** are in `vercel.json`. Add any new outside host there or it will be blocked.
 - **Design:**
   - Mahsa Nasiri's style (soft, tactile, rounded, calm), with press feedback on every control.
+  - Calm edition (`css/calm.css`, loaded last): warm paper palette, claret accent `#9B3423`, gold `--gold`, Newsreader serif (`--serif`) for titles, Hanken Grotesk (`--sans`) for text.
   - **Never emojis.** Use SVG icons from the sprite in `app.html`.
   - Check light and dark mode, on desktop and phone (375 px), before calling UI done.
 - **Copy:** plain, friendly words for filmmakers, no tech jargon.
 - **Check JS syntax** after edits: `node --check js/<file>.js`.
 
 ## Still to do
-- Razorpay live keys (payments are wired, keys pending).
+- Razorpay keys: the app owner pastes Key ID + Secret in Team & access > Payments (stored in `fd_pay_config`; `fd-pay` reads env secrets first, then that table).
 - Test the AI providers with real keys and tune the `AIM` model ids and inputs.
 - Optional: add `https://film-desk.vercel.app/**` to Supabase Auth redirect URLs.
