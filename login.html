@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in · Film Desk Studios</title>
+<meta name="description" content="Log in or create your Film Desk Studios account.">
+<meta name="theme-color" content="#f7f6f3">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f6f3;--card:#fff;--ink:#111;--ink2:#3b3b3b;--mute:#8a8a8a;--line:#e9e7e2;--acc:#D2362B;--soft:#fff1ec;--ok:#1f8a4c;--oksoft:#e8f6ee;--r:24px;--sh:0 1px 2px rgb(0 0 0/.04),0 24px 48px -28px rgb(0 0 0/.25);--h:"Outfit","Inter",system-ui,sans-serif;--b:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--dot:rgb(0 0 0/.045);--field:#faf9f7;--seg:#f0eee9}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e0e0f;--card:#18181a;--ink:#f3f1ec;--ink2:#c9c5bd;--mute:#8d887f;--line:#2a2a2d;--soft:rgba(232,73,61,.16);--acc:#E8493D;--ok:#4cc27e;--oksoft:rgba(76,194,126,.14);--dot:rgb(255 255 255/.05);--field:#121214;--seg:#111113;--sh:0 1px 2px rgb(0 0 0/.4),0 24px 48px -28px rgb(0 0 0/.8)}}
+*{box-sizing:border-box}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--b);-webkit-font-smoothing:antialiased;background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:22px 22px;display:flex;flex-direction:column;min-height:100vh}
+a{color:inherit}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.top{display:flex;align-items:center;justify-content:space-between;padding:20px 24px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.05rem var(--h);letter-spacing:-.02em}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--acc);color:#fff;display:grid;place-items:center}.logo i svg{width:16px;height:16px}
+.logo b{color:var(--acc)}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--mute);text-decoration:none;font-weight:500;font-size:.9rem;padding:8px 12px;border-radius:999px;transition:background .2s,color .2s}
+.back:hover{background:var(--card);color:var(--ink)}
+main{flex:1;display:grid;place-items:center;padding:12px 20px 40px}
+.card{width:100%;max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:32px 28px 28px;position:relative}
+.tile{width:56px;height:56px;border-radius:17px;background:var(--soft);color:var(--acc);display:grid;place-items:center;margin-bottom:18px}.tile svg{width:26px;height:26px}
+h1{font:800 1.75rem/1.15 var(--h);letter-spacing:-.035em;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 22px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--seg);border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:22px;position:relative}
+.seg a{position:relative;z-index:1;text-align:center;padding:9px 0;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;color:var(--mute);transition:color .25s}
+.seg a.on{color:var(--ink)}
+.seg .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--card);box-shadow:0 1px 2px rgb(0 0 0/.08),0 6px 14px -8px rgb(0 0 0/.3);transition:transform .35s cubic-bezier(.34,1.4,.64,1)}
+.seg.up .pill{transform:translateX(100%)}
+label{display:block;font-weight:600;font-size:.85rem;margin:0 0 6px;color:var(--ink2)}
+.f{margin-bottom:14px}
+.in{display:flex;align-items:center;gap:10px;background:var(--field);border:1px solid var(--line);border-radius:14px;padding:0 14px;transition:border-color .2s,box-shadow .2s,background .2s}
+.in svg{color:var(--mute)}
+.in:focus-within{border-color:var(--acc);box-shadow:0 0 0 4px var(--soft);background:var(--card)}
+.in:focus-within svg{color:var(--acc)}
+.in input{flex:1;min-width:0;border:0;background:none;outline:0;font:500 1rem var(--b);color:var(--ink);padding:13px 0}
+.in input::placeholder{color:var(--mute);font-weight:400}
+.eye{border:0;background:none;color:var(--mute);cursor:pointer;padding:6px;margin-right:-6px;border-radius:8px;display:grid;place-items:center}
+.eye:hover{color:var(--ink)}.eye:focus-visible{outline:2px solid var(--acc)}
+.row{display:flex;align-items:center;justify-content:space-between;margin:-2px 0 18px;font-size:.88rem}
+.lnk{background:none;border:0;padding:0;font:600 .88rem var(--b);color:var(--acc);cursor:pointer;text-decoration:none}
+.lnk:hover{text-decoration:underline}
+.chk{display:flex;align-items:center;gap:8px;color:var(--ink2);cursor:pointer;font-weight:500;font-size:.88rem;margin:0}
+.chk input{width:16px;height:16px;accent-color:var(--acc);margin:0}
+.meter{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:8px 0 4px}
+.meter i{height:4px;border-radius:4px;background:var(--line);transition:background .3s}
+.meter[data-s="1"] i:nth-child(-n+1){background:#e0573f}
+.meter[data-s="2"] i:nth-child(-n+2){background:#e59a2f}
+.meter[data-s="3"] i:nth-child(-n+3){background:#7bb547}
+.meter[data-s="4"] i{background:var(--ok)}
+.hint{font-size:.8rem;color:var(--mute);min-height:1.2em}
+.go{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;background:var(--acc);color:#fff;font:600 1rem var(--b);padding:14px 20px;cursor:pointer;box-shadow:0 12px 26px -14px rgb(210 54 43/.95);transition:transform .2s cubic-bezier(.34,1.56,.64,1),opacity .2s}
+.go:hover{transform:translateY(-1px)}.go:active{transform:scale(.97)}
+.go:disabled{opacity:.6;cursor:default;transform:none}
+.go:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.go .dot{width:26px;height:26px;border-radius:50%;background:rgb(255 255 255/.2);display:grid;place-items:center}.go .dot svg{width:15px;height:15px}
+.spin{width:18px;height:18px;border:2px solid rgb(255 255 255/.35);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(1turn)}}
+.msg{display:none;align-items:flex-start;gap:10px;border-radius:14px;padding:11px 13px;font-size:.88rem;margin-bottom:16px;line-height:1.45}
+.msg.show{display:flex}
+.msg.err{background:var(--soft);color:var(--acc)}
+.msg.ok{background:var(--oksoft);color:var(--ok)}
+.msg svg{margin-top:1px}
+.fine{color:var(--mute);font-size:.8rem;text-align:center;margin:16px 0 0}
+.alt{text-align:center;color:var(--mute);font-size:.9rem;margin:20px 0 0}
+.perks{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;margin:18px 0 0;padding:0;list-style:none;color:var(--mute);font-size:.82rem}
+.perks li{display:flex;align-items:center;gap:6px}.perks svg{width:14px;height:14px;color:var(--ok)}
+.done{text-align:center}
+.done .tile{margin:0 auto 18px;background:var(--oksoft);color:var(--ok)}
+.done p{color:var(--ink2);margin:0 0 6px}
+.done b{color:var(--ink)}
+.sec{width:100%;margin-top:10px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;font:600 .95rem var(--b);padding:12px;cursor:pointer;transition:transform .2s}
+.sec:active{transform:scale(.97)}.sec:disabled{opacity:.55;cursor:default}
+[hidden]{display:none!important}
+.swap{animation:in .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (max-width:480px){.card{padding:26px 20px 22px;border-radius:22px}h1{font-size:1.55rem}.top{padding:16px}.back span{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="clap" viewBox="0 0 24 24"><path d="M4 11h16v9H4z"/><path d="m4 11 1.5-5 14 3.5L19 11"/><path d="m9 7 1.6 3.6M14 8.2l1.6 3.6"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+  <symbol id="eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="eyeoff" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.1A9 9 0 0 1 12 6c6 0 9.5 6 9.5 6a16 16 0 0 1-3 3.6M6.3 7.6A16 16 0 0 0 2.5 12S6 18 12 18a9 9 0 0 0 4-.9M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5M12 16h.01"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8.5-8.5M16 7l2.5 2.5M14 9l2 2"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></symbol>
+</svg>
+
+<header class="top">
+  <a class="logo" href="/"><i><svg class="i"><use href="#clap"/></svg></i><span>Film Desk <b>Studios</b></span></a>
+  <a class="back" href="/"><svg class="i"><use href="#left"/></svg><span>Back to the website</span></a>
+</header>
+
+<main>
+  <div class="card" id="card">
+    <!-- log in / sign up -->
+    <section id="vAuth">
+      <div class="tile"><svg class="i" id="tIc"><use href="#user"/></svg></div>
+      <h1 id="ttl">Welcome back</h1>
+      <p class="sub" id="sub">Log in to open your projects on any device.</p>
+      <nav class="seg" id="seg" aria-label="Log in or sign up"><span class="pill"></span><a href="/login" data-m="in" class="on">Log in</a><a href="/signup" data-m="up">Sign up</a></nav>
+      <div class="msg" id="msg" role="alert"><svg class="i"><use href="#alert"/></svg><span></span></div>
+      <form id="fAuth" novalidate>
+        <div class="f"><label for="email">Email</label><div class="in"><svg class="i"><use href="#mail"/></svg><input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@studio.com" required></div></div>
+        <div class="f"><label for="pass">Password</label><div class="in"><svg class="i"><use href="#lock"/></svg><input id="pass" name="pass" type="password" autocomplete="current-password" placeholder="Your password" required minlength="6"><button type="button" class="eye" data-eye="pass" aria-label="Show password"><svg class="i"><use href="#eye"/></svg></button></div>
+          <div id="strength" hidden><div class="meter" id="meter" data-s="0"><i></i><i></i><i></i><i></i></div><div class="hint" id="shint">At least 8 characters. Mix in numbers or symbols.</div></div>
+        </div>
+        <div class="f" id="confirmF" hidden><label for="pass2">Confirm password</label><div class="in"><svg class="i"><use href="#lock"/></svg><input id="pass2" name="pass2" type="password" autocomplete="new-password" placeholder="Type it again"></div></div>
+        <div class="row" id="inRow"><span></span><button type="button" class="lnk" id="toForgot">Forgot password?</button></div>
+        <button class="go" id="go" type="submit"><span id="goT">Log in</span><span class="dot"><svg class="i"><use href="#right"/></svg></span></button>
+        <p class="fine" id="terms" hidden>By creating an account you agree to use Film Desk Studios fairly. Your projects stay yours.</p>
+      </form>
+      <ul class="perks" id="perks" hidden><li><svg class="i"><use href="#check"/></svg>Free to start</li><li><svg class="i"><use href="#check"/></svg>No card needed</li><li><svg class="i"><use href="#check"/></svg>Projects backed up</li></ul>
+    </section>
+
+    <!-- check your inbox -->
+    <section id="vSent" class="done" hidden>
+      <div class="tile"><svg class="i"><use href="#mail"/></svg></div>
+      <h1 id="sentT">Check your inbox</h1>
+      <p id="sentP">We sent a link to <b id="sentTo"></b>.</p>
+      <p class="sub" id="sentS">Open it on this device to finish. It can take a minute, and it may land in spam.</p>
+      <button class="sec" id="resend" type="button">Send it again</button>
+      <p class="alt"><button class="lnk" type="button" data-goto="in">Back to log in</button></p>
+    </section>
+
+    <!-- forgot -->
+    <section id="vForgot" hidden>
+      <div class="tile"><svg class="i"><use href="#key"/></svg></div>
+      <h1>Reset your password</h1>
+      <p class="sub">Type the email you signed up with and we will send a reset link.</p>
+      <div class="msg" id="msgF" role="alert"><svg class="i"><use href="#alert"/></svg><span></span></div>
+      <form id="fForgot" novalidate>
+        <div class="f"><label for="femail">Email</label><div class="in"><svg class="i"><use href="#mail"/></svg><input id="femail" type="email" autocomplete="email" inputmode="email" placeholder="you@studio.com" required></div></div>
+        <button class="go" type="submit"><span>Send reset link</span><span class="dot"><svg class="i"><use href="#right"/></svg></span></button>
+      </form>
+      <p class="alt"><button class="lnk" type="button" data-goto="in">Back to log in</button></p>
+    </section>
+
+    <!-- new password (from the reset email) -->
+    <section id="vReset" hidden>
+      <div class="tile"><svg class="i"><use href="#lock"/></svg></div>
+      <h1>Choose a new password</h1>
+      <p class="sub">You will stay logged in on this device.</p>
+      <div class="msg" id="msgR" role="alert"><svg class="i"><use href="#alert"/></svg><span></span></div>
+      <form id="fReset" novalidate>
+        <div class="f"><label for="npass">New password</label><div class="in"><svg class="i"><use href="#lock"/></svg><input id="npass" type="password" autocomplete="new-password" placeholder="At least 8 characters" required><button type="button" class="eye" data-eye="npass" aria-label="Show password"><svg class="i"><use href="#eye"/></svg></button></div></div>
+        <button class="go" type="submit"><span>Save and open my projects</span><span class="dot"><svg class="i"><use href="#right"/></svg></span></button>
+      </form>
+    </section>
+  </div>
+</main>
+
+<script>
+(() => {
+  const SB_URL = 'https://hqatexqeufohkisimqvq.supabase.co';
+  const SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhxYXRleHFldWZvaGtpc2ltcXZxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODk3MTIwNDYsImV4cCI6MjEwNTI4ODA0Nn0.Lj9cqjZ6g2I4GfFTdIxjoHyaR5Tuq22jsX488141i5w';
+  const AUTHKEY = 'fd.auth';
+  const $ = id => document.getElementById(id);
+  const qs = new URLSearchParams(location.search);
+  // only same-site app paths are allowed as the place to go after logging in
+  const nxt = (() => { const n = qs.get('next') || ''; return /^\/app(\b|[#?\/])/.test(n) ? n : '/app#/projects'; })();
+  const keep = j => localStorage.setItem(AUTHKEY, JSON.stringify({ access_token: j.access_token, refresh_token: j.refresh_token, expires_at: Date.now() + (j.expires_in || 3600) * 1000, email: j.user && j.user.email, id: j.user && j.user.id }));
+  const toApp = () => location.replace(nxt);
+
+  async function call(path, body, opt = {}) {
+    const r = await fetch(`${SB_URL}/auth/v1/${path}`, { method: opt.method || 'POST', headers: { apikey: SB_KEY, 'Content-Type': 'application/json', ...(opt.token ? { Authorization: 'Bearer ' + opt.token } : {}) }, body: JSON.stringify(body || {}) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.msg || j.error_description || j.message || j.error || 'Something went wrong. Try again.');
+    return j;
+  }
+  const friendly = m => /invalid login/i.test(m) ? 'That email and password do not match. Check them or reset your password.'
+    : /not confirmed/i.test(m) ? 'Confirm your email first. Open the link we sent you, or sign up again to get a new one.'
+    : /already registered|already exists/i.test(m) ? 'There is already an account with this email. Log in instead.'
+    : /rate limit|too many|security purposes/i.test(m) ? 'Too many tries. Wait a minute and try again.'
+    : /failed to fetch|network/i.test(m) ? 'No internet connection. Check it and try again.' : m;
+  function say(box, text, ok) { const b = $(box); b.className = 'msg show ' + (ok ? 'ok' : 'err'); b.querySelector('span').textContent = text; b.querySelector('use').setAttribute('href', ok ? '#check' : '#alert'); }
+  const hush = box => { $(box).className = 'msg'; };
+  function busy(btn, on, label) {
+    btn.disabled = on;
+    if (on) { btn.dataset.html = btn.innerHTML; btn.innerHTML = `<span class="spin"></span><span>${label}</span>`; }
+    else if (btn.dataset.html) btn.innerHTML = btn.dataset.html;
+  }
+
+  /* views */
+  const views = ['vAuth', 'vSent', 'vForgot', 'vReset'];
+  function show(v) { views.forEach(x => { $(x).hidden = x !== v; }); $(v).classList.remove('swap'); void $(v).offsetWidth; $(v).classList.add('swap'); const f = $(v).querySelector('input'); if (f && matchMedia('(pointer:fine)').matches) f.focus(); }
+
+  let mode = /signup/.test(location.pathname) || qs.has('signup') ? 'up' : 'in';
+  function setMode(m, push) {
+    mode = m; const up = m === 'up';
+    $('seg').classList.toggle('up', up);
+    $('seg').querySelectorAll('a').forEach(a => a.classList.toggle('on', a.dataset.m === m));
+    $('ttl').textContent = up ? 'Create your account' : 'Welcome back';
+    $('sub').textContent = up ? 'Your projects back up to it and open on any device.' : 'Log in to open your projects on any device.';
+    $('tIc').querySelector('use').setAttribute('href', up ? '#clap' : '#user');
+    $('goT').textContent = up ? 'Create account' : 'Log in';
+    $('pass').setAttribute('autocomplete', up ? 'new-password' : 'current-password');
+    $('pass').placeholder = up ? 'At least 8 characters' : 'Your password';
+    $('strength').hidden = !up; $('confirmF').hidden = !up; $('terms').hidden = !up; $('perks').hidden = !up; $('inRow').hidden = up;
+    document.title = (up ? 'Sign up' : 'Log in') + ' · Film Desk Studios';
+    hush('msg');
+    if (push) {
+      const local = location.pathname.endsWith('.html');
+      const p = new URLSearchParams(); if (local && up) p.set('signup', ''); if (qs.get('next')) p.set('next', qs.get('next'));
+      const q = p.toString().replace('signup=', 'signup');
+      history.replaceState(null, '', (local ? location.pathname : (up ? '/signup' : '/login')) + (q ? '?' + q : ''));
+    }
+    show('vAuth');
+  }
+  $('seg').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); setMode(a.dataset.m, true); });
+  document.addEventListener('click', e => { const g = e.target.closest('[data-goto]'); if (g) setMode(g.dataset.goto, true); });
+
+  /* show / hide password */
+  document.querySelectorAll('[data-eye]').forEach(b => b.addEventListener('click', () => {
+    const i = $(b.dataset.eye), on = i.type === 'password'; i.type = on ? 'text' : 'password';
+    b.querySelector('use').setAttribute('href', on ? '#eyeoff' : '#eye'); b.setAttribute('aria-label', on ? 'Hide password' : 'Show password');
+  }));
+
+  /* strength */
+  const score = p => !p ? 0 : Math.max(1, Math.min(4, (p.length >= 8) + (p.length >= 12) + (/[0-9]/.test(p) && /[a-zA-Z]/.test(p)) + (/[^a-zA-Z0-9]/.test(p) || (/[A-Z]/.test(p) && /[a-z]/.test(p)))));
+  const words = ['At least 8 characters. Mix in numbers or symbols.', 'Weak. Make it longer.', 'Okay. Add a number or symbol.', 'Good.', 'Strong password.'];
+  $('pass').addEventListener('input', () => { if (mode !== 'up') return; const s = score($('pass').value); $('meter').dataset.s = s; $('shint').textContent = words[s]; });
+
+  /* log in / sign up */
+  let lastEmail = '', sentKind = 'signup';
+  const back = encodeURIComponent(location.origin + '/login');
+  $('fAuth').addEventListener('submit', async e => {
+    e.preventDefault(); hush('msg');
+    const email = $('email').value.trim().toLowerCase(), pass = $('pass').value;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say('msg', 'Type a valid email address.'); $('email').focus(); return; }
+    if (!pass) { say('msg', 'Type your password.'); $('pass').focus(); return; }
+    if (mode === 'up') {
+      if (pass.length < 8) { say('msg', 'Use at least 8 characters for your password.'); $('pass').focus(); return; }
+      if (pass !== $('pass2').value) { say('msg', 'The two passwords do not match.'); $('pass2').focus(); return; }
+    }
+    const btn = $('go'); busy(btn, true, mode === 'up' ? 'Creating account' : 'Logging in');
+    try {
+      if (mode === 'up') {
+        const j = await call('signup?redirect_to=' + back, { email, password: pass });
+        if (j.access_token) { keep(j); toApp(); return; }
+        // an email that already has a confirmed account comes back with no identities
+        if (j.identities && !j.identities.length) { busy(btn, false); setMode('in', true); $('email').value = email; say('msg', 'There is already an account with this email. Log in instead.'); return; }
+        lastEmail = email; sentKind = 'signup';
+        $('sentT').textContent = 'Check your inbox'; $('sentTo').textContent = email;
+        $('sentS').textContent = 'Click the link in it to confirm your account, and you are in. It can take a minute, and it may land in spam.';
+        busy(btn, false); show('vSent');
+      } else {
+        const j = await call('token?grant_type=password', { email, password: pass });
+        keep(j);
+        toApp();
+      }
+    } catch (err) { busy(btn, false); say('msg', friendly(err.message)); }
+  });
+
+  /* resend */
+  $('resend').addEventListener('click', async () => {
+    const b = $('resend'); b.disabled = true; b.textContent = 'Sending';
+    try {
+      if (sentKind === 'signup') await call('resend?redirect_to=' + back, { type: 'signup', email: lastEmail });
+      else await call('recover?redirect_to=' + back, { email: lastEmail });
+      b.textContent = 'Sent again';
+      setTimeout(() => { b.disabled = false; b.textContent = 'Send it again'; }, 30000);
+    } catch (err) { b.disabled = false; b.textContent = friendly(err.message); setTimeout(() => { b.textContent = 'Send it again'; }, 4000); }
+  });
+
+  /* forgot */
+  $('toForgot').addEventListener('click', () => { $('femail').value = $('email').value; hush('msgF'); show('vForgot'); });
+  $('fForgot').addEventListener('submit', async e => {
+    e.preventDefault(); hush('msgF');
+    const email = $('femail').value.trim().toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say('msgF', 'Type a valid email address.'); return; }
+    const btn = e.target.querySelector('.go'); busy(btn, true, 'Sending');
+    try {
+      await call('recover?redirect_to=' + back, { email });
+      lastEmail = email; sentKind = 'recovery';
+      $('sentT').textContent = 'Reset link sent'; $('sentTo').textContent = email;
+      $('sentS').textContent = 'Open it on this device to choose a new password. If there is no account with this email, nothing will arrive.';
+      busy(btn, false); show('vSent');
+    } catch (err) { busy(btn, false); say('msgF', friendly(err.message)); }
+  });
+
+  /* new password */
+  let recoverTok = null;
+  $('fReset').addEventListener('submit', async e => {
+    e.preventDefault(); hush('msgR');
+    const p = $('npass').value;
+    if (p.length < 8) { say('msgR', 'Use at least 8 characters.'); return; }
+    const btn = e.target.querySelector('.go'); busy(btn, true, 'Saving');
+    try { await call('user', { password: p }, { method: 'PUT', token: recoverTok.access_token }); keep(recoverTok); toApp(); }
+    catch (err) { busy(btn, false); say('msgR', friendly(err.message)); }
+  });
+
+  /* links from the emails come back with the session in the hash */
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  if (h.get('error_description')) { setMode(mode); say('msg', /expired|invalid/i.test(h.get('error_description')) ? 'That link has expired. Ask for a new one.' : h.get('error_description').replace(/\+/g, ' ')); return; }
+  if (h.get('access_token')) {
+    const tok = { access_token: h.get('access_token'), refresh_token: h.get('refresh_token'), expires_in: +h.get('expires_in') || 3600 };
+    setMode(mode); $('vAuth').hidden = true;
+    fetch(`${SB_URL}/auth/v1/user`, { headers: { apikey: SB_KEY, Authorization: 'Bearer ' + tok.access_token } }).then(r => r.ok ? r.json() : Promise.reject())
+      .then(u => {
+        tok.user = u;
+        if (h.get('type') === 'recovery') { recoverTok = tok; show('vReset'); }
+        else { keep(tok); toApp(); }
+      }).catch(() => { setMode(mode); say('msg', 'That link did not work. Log in, or ask for a new link.'); });
+    return;
+  }
+
+  /* already logged in on this device: straight to the projects */
+  try { const s = JSON.parse(localStorage.getItem(AUTHKEY) || 'null'); if (s && s.refresh_token && !qs.has('switch')) { toApp(); return; } } catch {}
+  setMode(mode);
+  if (qs.get('email')) $('email').value = qs.get('email');
+})();
+</script>
+</body>
+</html>

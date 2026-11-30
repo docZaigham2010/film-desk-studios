@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film Desk Studios: plan, shoot and post from one desk</title>
+<meta name="description" content="Films, ads, music videos, reels, YouTube, documentaries and AI films. Script, shots, storyboard, schedule, money and posting in one place.">
+<meta name="theme-color" content="#f7f6f3">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+<script>
+  // old app links (#/page or #join=) still open the app
+  if (/^#(\/|join=)/.test(location.hash)) location.replace('/app' + location.hash);
+</script>
+<style>
+:root{color-scheme:light;--bg:#f7f6f3;--card:#fff;--ink:#111;--ink2:#3b3b3b;--mute:#8a8a8a;--line:#e9e7e2;--acc:#D2362B;--soft:#fff1ec;--r:22px;--sh:0 1px 2px rgb(0 0 0/.04),0 18px 40px -24px rgb(0 0 0/.22);--h:"Outfit","Inter",system-ui,sans-serif;--b:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--hand:"Caveat",cursive;--two:#a3a09a;--dot:rgb(0 0 0/.045);--navbg:rgb(255 255 255/.82)}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e0e0f;--card:#18181a;--ink:#f3f1ec;--ink2:#c9c5bd;--mute:#8d887f;--line:#2a2a2d;--soft:rgba(232,73,61,.16);--acc:#E8493D;--two:#77736c;--dot:rgb(255 255 255/.05);--navbg:rgb(24 24 26/.8);--sh:0 1px 2px rgb(0 0 0/.4),0 18px 40px -24px rgb(0 0 0/.7)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--b);-webkit-font-smoothing:antialiased;overflow-x:hidden;background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:22px 22px}
+a{color:inherit}h1,h2,h3{font-family:var(--h);letter-spacing:-.035em;margin:0}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:999px;font:600 .95rem var(--b);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s;white-space:nowrap}
+.btn:active{transform:scale(.96)}
+.btn.pri{background:var(--acc);color:#fff;box-shadow:0 10px 24px -12px rgb(210 54 43/.9)}
+.btn.pri:hover{transform:translateY(-1px)}
+.btn.sec{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn.lg{padding:15px 28px;font-size:1.02rem}
+.btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.nav{position:sticky;top:0;z-index:20;padding:12px 0}
+.nav-in{display:flex;align-items:center;gap:16px;padding:8px 8px 8px 16px;background:var(--navbg);border:1px solid var(--line);border-radius:999px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;font:800 1.12rem var(--h);letter-spacing:-.04em}
+.logo i{width:28px;height:28px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center}.logo i svg{width:16px;height:16px}
+.logo b{color:var(--acc)}
+.nav-l{display:flex;gap:4px;margin:0 auto}.nav-l a{padding:8px 14px;border-radius:999px;font-size:.92rem;color:var(--ink2);text-decoration:none}.nav-l a:hover{background:var(--line)}
+.nav-r{display:flex;gap:8px;margin-left:auto}.nav-r .btn{padding:9px 18px;font-size:.9rem}
+.hero{position:relative;padding:70px 0 30px;text-align:center}
+.icon-tile{width:64px;height:64px;margin:0 auto;border-radius:18px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);display:grid;place-items:center;color:var(--acc)}.icon-tile svg{width:32px;height:32px}
+.chip{display:inline-block;max-width:100%;padding:6px 14px;background:var(--card);border:1px solid var(--line);border-radius:999px;font-size:.85rem;color:var(--ink2)}
+.chip i{display:inline-block;vertical-align:middle;margin:-2px 8px 0 0;width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--soft)}
+.hero h1{font-size:clamp(2.5rem,7vw,4.6rem);line-height:1.02;font-weight:600;margin:22px auto 0;max-width:860px}
+.hero h1 span{display:block;color:var(--two)}
+.hero .sub{max-width:600px;margin:20px auto 0;font-size:1.08rem;color:var(--ink2)}
+.cta{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:30px}.cta small{color:var(--mute);font-size:.85rem}
+.fl{position:absolute;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);padding:12px 14px;text-align:left;font-size:.82rem;width:220px}
+.fl b{display:block;font-size:.86rem;margin-bottom:4px}.fl .k{font-size:.72rem;color:var(--mute);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.fl .ok{color:#1f9d55;font-weight:700}
+.fl.note{background:#fff4a8;border-color:#f1e18a;transform:rotate(-4deg);font:600 1.25rem/1.15 var(--hand);color:#3b3412;width:200px}
+.fl.n1{left:0;top:70px}.fl.n2{right:0;top:60px}.fl.n3{left:30px;top:330px}.fl.n4{right:20px;top:320px}
+.frame{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 30px 70px -40px rgb(0 0 0/.45);overflow:hidden;margin:56px auto 0;max-width:1040px;text-align:left}
+.bar3{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}.bar3 i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.mock{display:grid;grid-template-columns:200px 1fr;min-height:380px}
+.mock aside{border-right:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;gap:4px;font-size:.84rem;color:var(--mute);font-weight:600}
+.mock aside .pj{display:flex;gap:8px;align-items:center;padding:8px;border-radius:12px;background:var(--bg);color:var(--ink);margin-bottom:8px}
+.mock aside .pj i{width:26px;height:26px;border-radius:8px;background:var(--soft);color:var(--acc);display:grid;place-items:center}.mock aside .pj i svg{width:14px;height:14px}
+.mock aside span{padding:6px 8px;border-radius:10px}.mock aside span.on{background:var(--soft);color:var(--acc)}
+.mock .bd{padding:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-content:start}
+.mock .bd h4{grid-column:1/-1;margin:0 0 4px;font:600 1.3rem var(--h);letter-spacing:-.03em}
+.col{background:var(--bg);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px;min-height:250px}
+.col b{font-size:.78rem;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:.82rem;line-height:1.35}
+.card em{display:block;font-style:normal;color:var(--mute);font-size:.74rem;margin-top:4px}
+.card.hot{border-color:var(--acc)}
+.sec{padding:90px 0 0}
+.sec-h{text-align:center;max-width:640px;margin:0 auto 46px}
+.kick{display:inline-block;font:600 .78rem var(--b);letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
+.sec-h h2{font-size:clamp(1.9rem,4.2vw,2.8rem);line-height:1.06;font-weight:600}.sec-h h2 span{color:var(--two)}
+.sec-h p{color:var(--ink2);margin:14px 0 0;font-size:1.04rem}
+.types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ty{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.ty i{width:40px;height:40px;border-radius:12px;background:var(--soft);color:var(--acc);display:grid;place-items:center;margin-bottom:12px}
+.ty h3{font-size:1.05rem;font-weight:600}.ty p{margin:6px 0 0;color:var(--ink2);font-size:.9rem}
+.also{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:860px;margin:0 auto}
+.also span{padding:10px 16px;background:var(--card);border:1px solid var(--line);border-radius:999px;font-size:.92rem;color:var(--ink2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.step em{font-style:normal;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--acc);font-weight:700;margin-bottom:14px}
+.step h3{font-size:1.15rem;font-weight:600}.step p{color:var(--ink2);margin:8px 0 0;font-size:.95rem}
+.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:820px;margin:0 auto}
+.price{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:var(--sh)}
+.price.pick{border-color:var(--acc)}
+.price h3{font-size:1.2rem;font-weight:600}
+.price .amt{font:600 3rem/1 var(--h);letter-spacing:-.05em;margin:12px 0 4px}.price .amt small{font-size:1rem;color:var(--mute);letter-spacing:0;font-weight:500}
+.price .once{color:var(--mute);font-size:.92rem}
+.price ul{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px}
+.price li{display:flex;gap:10px;color:var(--ink2);font-size:.95rem}.price li svg{color:#1f9d55;margin-top:3px;width:16px;height:16px}
+.price .btn{width:100%}
+.faq{max-width:760px;margin:0 auto;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}summary::-webkit-details-marker{display:none}
+summary svg{transition:transform .3s cubic-bezier(.34,1.56,.64,1)}details[open] summary svg{transform:rotate(45deg)}
+details p{color:var(--ink2);margin:10px 0 0;font-size:.95rem}
+.end{text-align:center;padding:100px 0 80px}.end h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:600;line-height:1.05}.end h2 span{display:block;color:var(--two)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:.85rem}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:1100px){.fl{display:none}}
+@media (max-width:860px){.nav-l{display:none}.types{grid-template-columns:1fr 1fr}.steps,.prices{grid-template-columns:1fr}.mock{grid-template-columns:1fr}.mock aside{display:none}.mock .bd{grid-template-columns:1fr 1fr}.mock .bd .col:nth-child(n+4){display:none}}
+@media (max-width:520px){.types{grid-template-columns:1fr}.hero{padding-top:40px}.nav-r .sec{display:none}.logo span{font-size:1rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="clap" viewBox="0 0 24 24"><path d="M4 11h16v9H4z"/><path d="m4 11 1.5-5 14 3.5L19 11"/><path d="m9 7 1.6 3.6M14 8.2l1.6 3.6"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+  <symbol id="brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="cam" viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="11" rx="2"/><path d="m16 11 5-3v9l-5-3"/></symbol>
+  <symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3.5 13.8 9a2 2 0 0 0 1.2 1.2l5.5 1.8-5.5 1.8a2 2 0 0 0-1.2 1.2L12 20.5 10.2 15a2 2 0 0 0-1.2-1.2L3.5 12 9 10.2A2 2 0 0 0 10.2 9z"/></symbol>
+</svg>
+
+<header class="nav"><div class="wrap"><div class="nav-in">
+  <a class="logo" href="/"><i><svg class="i"><use href="#clap"/></svg></i><span>Film Desk <b>Studios</b></span></a>
+  <nav class="nav-l" aria-label="Sections"><a href="#make">What you can make</a><a href="#how">How it works</a><a href="#price">Price</a><a href="#faq">FAQ</a></nav>
+  <div class="nav-r"><a class="btn sec" href="/login">Log in</a><a class="btn pri" href="/signup">Start free</a></div>
+</div></div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div class="fl note n1" aria-hidden="true">Reel 14: hook first,<br>payoff at 3 s</div>
+  <div class="fl n2" aria-hidden="true"><span class="k">Lighting</span><b>Scene 4, shot 4B</b>Key 2 m away · f/2.8 at 800</div>
+  <div class="fl n3" aria-hidden="true"><span class="k">Client</span><b>Round 2 approved</b>3 of 4 deliverables sent <span class="ok">on time</span></div>
+  <div class="fl n4" aria-hidden="true"><span class="k">AI shot 7</span><b>Picked after 4 tries</b>₹120 spent on this shot</div>
+
+  <div class="icon-tile"><svg class="i"><use href="#clap"/></svg></div>
+  <p style="margin:22px 0 0"><span class="chip"><i></i>For solo filmmakers and creators · <b>free to start</b></span></p>
+  <h1>Plan, shoot and post every project <span>from one desk</span></h1>
+  <p class="sub">Short films, ads, music videos, reels, YouTube, documentaries and AI films. Script, shots, storyboard, schedule, money and your posting calendar, all linked together.</p>
+  <div class="cta"><a class="btn pri lg" href="/signup">Start your first project</a><small>No card needed · works on your phone, tablet and laptop</small></div>
+
+  <div class="frame" aria-hidden="true"><div class="bar3"><i></i><i></i><i></i></div>
+    <div class="mock">
+      <aside><div class="pj"><i><svg class="i"><use href="#phone"/></svg></i><span style="padding:0">Gear tips series<br><small style="color:var(--mute);font-weight:500">Reels and shorts</small></span></div><span class="on">Content planner</span><span>Script</span><span>Shot list</span><span>Storyboard</span><span>Locations</span><span>Toolkit</span></aside>
+      <div class="bd"><h4>Content planner</h4>
+        <div class="col"><b>Ideas</b><div class="card">3 lenses under ₹20k<em>Instagram · Reel</em></div><div class="card">Phone vs cinema camera<em>YouTube Shorts</em></div></div>
+        <div class="col"><b>Scripting</b><div class="card hot">Light a face with one lamp<em>Hook: "One lamp. Watch."</em></div></div>
+        <div class="col"><b>Editing</b><div class="card">Client BTS, cafe ad<em>Posts Friday</em></div></div>
+        <div class="col"><b>Posted</b><div class="card">Night shoot on a budget<em>48K views · 9.2% engagement</em></div></div>
+      </div></div></div>
+</div></section>
+
+<section class="sec" id="make"><div class="wrap">
+  <div class="sec-h"><span class="kick">What you can make</span><h2>One app for every kind of film <span>you make</span></h2><p>Pick what you are making. The project opens with just the pages that kind of work needs.</p></div>
+  <div class="types">
+    <div class="ty"><i><svg class="i"><use href="#clap"/></svg></i><h3>Short and feature films</h3><p>Screenplay, breakdown, shot list, storyboard, stripboard and festivals.</p></div>
+    <div class="ty"><i><svg class="i"><use href="#brief"/></svg></i><h3>Ads and brand films</h3><p>Client brief, deliverables, feedback rounds, and a quote that adds up GST.</p></div>
+    <div class="ty"><i><svg class="i"><use href="#play"/></svg></i><h3>Music videos</h3><p>Treatment, performance and story setups, looks and locations.</p></div>
+    <div class="ty"><i><svg class="i"><use href="#phone"/></svg></i><h3>Reels and shorts</h3><p>Hooks, a script by the second, a posting calendar and what worked.</p></div>
+    <div class="ty"><i><svg class="i"><use href="#cam"/></svg></i><h3>YouTube</h3><p>Idea to upload, sponsors, and the numbers for every video.</p></div>
+    <div class="ty"><i><svg class="i"><use href="#mic"/></svg></i><h3>Documentaries</h3><p>Subjects, questions, releases, selects and the paper edit.</p></div>
+    <div class="ty"><i><svg class="i"><use href="#spark"/></svg></i><h3>AI films</h3><p>A prompt for every shot, one style bible, and every generation's cost.</p></div>
+    <div class="ty"><i><svg class="i"><use href="#film"/></svg></i><h3>Working with a crew</h3><p>Turn on crew pages: call sheets, roles, duties and a walkie-talkie.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-h"><span class="kick">The toolkit</span><h2>The tools you reach for <span>on every shoot</span></h2></div>
+  <div class="also"><span>Exposure meter</span><span>Sun and weather</span><span>Lighting maths</span><span>Lens and framing</span><span>Digital slate</span><span>Teleprompter</span><span>Sound meter</span><span>Timecode</span><span>Platform specs and safe zones</span><span>Hook writer</span><span>Caption check</span><span>What to charge</span><span>Storyboard with Pencil</span><span>Lighting diagrams</span><span>Colour palette from a photo</span><span>Release signed on the phone</span><span>Checklists</span><span>Glossary</span></div>
+</div></section>
+
+<section class="sec" id="how"><div class="wrap">
+  <div class="sec-h"><span class="kick">How it works</span><h2>Ready in a minute</h2></div>
+  <div class="steps">
+    <div class="step"><em>1</em><h3>Start a project</h3><p>Pick film, ad, reel, YouTube, documentary or AI film, and give it a name.</p></div>
+    <div class="step"><em>2</em><h3>Plan it your way</h3><p>Write, list shots, board frames and plan the day. Everything links to everything.</p></div>
+    <div class="step"><em>3</em><h3>Shoot, deliver, post</h3><p>Use the tools on set, send the quote, deliver the cuts, and track how it did.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="price"><div class="wrap">
+  <div class="sec-h"><span class="kick">Price</span><h2>Free to start. <span>Pro when you are ready.</span></h2></div>
+  <div class="prices">
+    <div class="price"><h3>Free</h3><div class="amt">₹0</div><span class="once">For trying it out</span><ul><li><svg class="i"><use href="#check"/></svg>Every project type and tool</li><li><svg class="i"><use href="#check"/></svg>Saved on your device</li><li><svg class="i"><use href="#check"/></svg>Prints and PDFs</li></ul><a class="btn sec" href="/signup">Start free</a></div>
+    <div class="price pick"><h3>Pro</h3><div class="amt">₹499<small>/month</small></div><span class="once">For working filmmakers</span><ul><li><svg class="i"><use href="#check"/></svg>Projects backed up to your account</li><li><svg class="i"><use href="#check"/></svg>Open them on any device</li><li><svg class="i"><use href="#check"/></svg>Crew pages and team sync</li><li><svg class="i"><use href="#check"/></svg>New tools first</li></ul><a class="btn pri" href="/signup">Get Pro</a></div>
+  </div>
+</div></section>
+
+<section class="sec" id="faq"><div class="wrap">
+  <div class="sec-h"><h2>Questions</h2></div>
+  <div class="faq">
+    <details><summary>I work alone. Is this for me?<svg class="i"><use href="#plus"/></svg></summary><p>Yes. Projects start in "just me" mode with no crew pages. Turn them on only if a crew joins.</p></details>
+    <details><summary>Does it work without internet on a shoot?<svg class="i"><use href="#plus"/></svg></summary><p>Yes. Everything runs on your device. Backups catch up when you are online again.</p></details>
+    <details><summary>Can I install it like an app?<svg class="i"><use href="#plus"/></svg></summary><p>Yes. On a phone, use "Add to Home Screen". On a laptop, use the install button in the address bar.</p></details>
+    <details><summary>Can I import my screenplay?<svg class="i"><use href="#plus"/></svg></summary><p>Yes: Fountain, Final Draft and PDF. Scenes and characters fill in by themselves.</p></details>
+    <details><summary>Who can see my projects?<svg class="i"><use href="#plus"/></svg></summary><p>Only you. Backups are tied to your account, and nothing is shared unless you invite someone.</p></details>
+  </div>
+</div></section>
+
+<section class="end"><div class="wrap">
+  <h2>Your next project <span>starts here</span></h2>
+  <div class="cta"><a class="btn pri lg" href="/signup">Start free</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Film Desk Studios</span><span>Made for filmmakers and creators.</span></div></footer>
+</body>
+</html>

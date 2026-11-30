@@ -1,0 +1,11 @@
+{
+  "name": "Film Desk Studios",
+  "short_name": "Film Desk",
+  "description": "Plan, shoot and post films, ads, reels and more.",
+  "start_url": "/app#/projects",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F2F0EB",
+  "theme_color": "#F2F0EB",
+  "icons": [{ "src": "/assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
