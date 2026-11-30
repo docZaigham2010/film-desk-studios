@@ -155,3 +155,29 @@ body{font-family:var(--sans);font-size:15px;letter-spacing:-.003em;
 /* the notice bubble hides fully when it is not showing */
 #toast{opacity:0;visibility:hidden;transition:transform .45s var(--spring),opacity .25s,visibility 0s .45s;background:#241F19;box-shadow:0 14px 30px -14px rgba(20,14,8,.6)}
 #toast.show{opacity:1;visibility:visible;transition:transform .45s var(--spring),opacity .2s}
+/* plans below the one you have */
+.plan.below{opacity:.62}
+.plan-inc{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--muted)}
+.plan-inc svg{width:15px;height:15px;color:var(--ok)}
+/* logo */
+.mark-img{width:34px;height:34px;border-radius:10px;flex:none;box-shadow:0 1px 2px rgba(60,44,25,.15)}
+.brand em,.hm-logo em{font-style:italic;color:var(--accent)}
+
+/* ---------- simple menu ---------- */
+.nav-ess{display:grid;gap:1px;margin-top:4px}
+.nav-ess .nl{padding:9px 12px;font-size:14.5px}
+.more-t{display:flex;align-items:center;gap:11px;width:100%;margin-top:10px;padding:9px 12px;border:1px dashed color-mix(in srgb,var(--muted) 35%,var(--line));border-radius:12px;background:transparent;color:var(--muted);font-weight:600;font-size:13.5px;text-align:left}
+.more-t span{flex:1}
+.more-t svg{width:16px;height:16px}
+.more-t svg:last-child{transition:transform .35s var(--spring)}
+.more-t.open svg:last-child{transform:rotate(180deg)}
+.more-t:hover{color:var(--ink);border-color:var(--line);background:var(--card)}
+.more-nav{display:none;margin-top:6px;padding-left:4px;border-left:1px solid var(--line)}
+.more-nav.open{display:block;animation:pop .35s var(--spring)}
+.more-nav .ngb .nlab{font-size:14px}
+.foot-more summary{list-style:none;cursor:pointer}
+.foot-more summary::-webkit-details-marker{display:none}
+.foot-more summary .chev{margin-left:auto;transition:transform .3s var(--spring)}
+.foot-more[open] summary .chev{transform:rotate(180deg)}
+.foot-more .sb:not(summary){padding-left:18px}
+.side-foot{border-top:1px solid var(--line)}

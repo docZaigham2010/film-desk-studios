@@ -1,0 +1,32 @@
+FILM DESK STUDIOS: INSTAGRAM
+
+Name field:
+Film Desk Studios
+
+Username:
+@filmdeskstudios
+
+Bio (pick one; each is under Instagram's 150-character limit)
+
+Option 1
+Your whole film on one desk.
+Script, shots, budget, crew, festivals.
+Reels from real sets.
+Powered by Auzaie
+
+Option 2
+The production desk for filmmakers.
+Write it. Plan it. Shoot it. Send it out.
+Made in Kashmir.
+Powered by Auzaie
+
+Option 3
+Plan your film from your phone.
+Script to festivals, shared with your crew.
+Powered by Auzaie
+
+Link in bio:
+film-desk.vercel.app
+
+Profile picture:
+png/logo-claret-circle.png (or png/logo-dark-circle.png)

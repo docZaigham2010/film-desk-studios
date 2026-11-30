@@ -73,6 +73,7 @@ const PLANS = [
   ['pro', 'Pro', 499, 'For a working crew', ['Team sync with invite links', 'Crew roles and permissions', 'Photos and files shared with the team', 'Festival tracker reminders']],
   ['studio', 'Studio', 1499, 'For a production house', ['Everything in Pro', 'Many films at once', 'Priority help on shoot days', 'Early access to new tools']],
 ];
+const PLAN_RANK = { free: 0, pro: 1, studio: 2 };
 const planName = k => (PLANS.find(p => p[0] === k) || PLANS[0])[1];
 
 /* ---------- the page ---------- */
@@ -99,11 +100,11 @@ function accAccount() {
   const who = s ? `<section class="card acc-me"><div class="acc-av">${icon('user')}</div><div class="acc-id"><b>${esc(s.email || 'Signed in')}</b><span>${p ? `${planName(p.plan)} until ${fmtDate(p.until.slice(0, 10))}` : 'Free plan'}</span></div><button class="btn ghost press" data-act="acc-out">Sign out</button></section>`
     : `<section class="card"><div class="card-head"><span class="ttl">Your account</span><span class="hint">Your film stays on this device either way</span></div>
       <div class="acc-gate"><p>Log in to back up your projects and open them on any device.</p><div class="acc-btns"><a class="btn press" href="/login?next=%2Fapp%23%2Faccess">Log in <span class="dot">${icon('right')}</span></a><a class="btn ghost press" href="/signup?next=%2Fapp%23%2Faccess">${icon('plus')}Create account</a></div></div></section>`;
-  const cards = PLANS.map(([k, name, price, line, feats]) => `<div class="plan ${k === cur ? 'cur' : ''} ${k === 'pro' ? 'pick' : ''}">
-      <div class="plan-h"><b>${name}</b>${k === cur ? '<span class="plan-tag">Your plan</span>' : k === 'pro' ? '<span class="plan-tag hot">Most crews</span>' : ''}</div>
+  const cards = PLANS.map(([k, name, price, line, feats]) => `<div class="plan ${k === cur ? 'cur' : ''} ${k === 'pro' && cur === 'free' ? 'pick' : ''} ${PLAN_RANK[k] < PLAN_RANK[cur] ? 'below' : ''}">
+      <div class="plan-h"><b>${name}</b>${k === cur ? '<span class="plan-tag">Your plan</span>' : k === 'pro' && cur === 'free' ? '<span class="plan-tag hot">Most crews</span>' : ''}</div>
       <div class="plan-p">${price ? `₹${price.toLocaleString('en-IN')}<span>/month</span>` : 'Free'}</div><p>${line}</p>
       <ul>${feats.map(f => `<li>${icon('check')}${f}</li>`).join('')}</ul>
-      ${k === 'free' || k === cur ? '' : `<button class="btn press" data-act="acc-plan" data-plan="${k}">${s ? `Get ${name}` : `Sign in to get ${name}`} <span class="dot">${icon('right')}</span></button>`}</div>`).join('');
+      ${k === cur ? '' : PLAN_RANK[k] < PLAN_RANK[cur] ? `<span class="plan-inc">${icon('check')}Included in your ${planName(cur)} plan</span>` : `<button class="btn press" data-act="acc-plan" data-plan="${k}">${s ? `Get ${name}` : `Sign in to get ${name}`} <span class="dot">${icon('right')}</span></button>`}</div>`).join('');
   return `${who}<section class="card"><div class="card-head"><span class="ttl">Plans</span><span class="hint">${pay && pay.configured === false ? 'Payments switch on soon. Everything works on the free plan meanwhile.' : 'Paid in rupees through Razorpay: UPI, cards or netbanking'}</span></div><div class="plans">${cards}</div></section>`;
 }
 FORMS['acc-auth'] = (f, e) => {

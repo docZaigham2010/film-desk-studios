@@ -134,7 +134,7 @@ V.projects = {
     const greet = hr < 5 ? 'Up late' : hr < 12 ? 'Good morning' : hr < 17 ? 'Good afternoon' : 'Good evening';
     const name = em ? em.split('@')[0].replace(/[._\d]+/g, ' ').trim().split(' ')[0] : '';
     const status = signed ? (cloudErr || (PR.list.some(p => p.cloud) ? 'Backed up to your account' : 'Backing up to your account')) : 'Only on this device';
-    return `<header class="hm-top"><a class="hm-logo" href="/"><span class="mark">${icon('clap')}</span><span>Film Desk <b>Studios</b></span></a>
+    return `<header class="hm-top"><a class="hm-logo" href="/"><img class="mark-img" src="/assets/icon.svg" alt=""><span>Film Desk <em>Studios</em></span></a>
         <div class="hm-r"><button class="ib press" data-top="theme" aria-label="Switch theme">${icon(document.documentElement.dataset.theme === 'dark' ? 'sun' : 'moon')}</button>
         <div class="hm-me"><button class="hm-av press" data-act="hm-menu" aria-haspopup="menu" aria-label="Account">${esc((em || '?')[0].toUpperCase())}</button>
           <div class="hm-menu" role="menu"><div class="hm-mh"><b>${esc(em || 'Not logged in')}</b><span>${Auth.plan ? planName(Auth.plan.plan) + ' plan' : 'Free plan'}</span></div>

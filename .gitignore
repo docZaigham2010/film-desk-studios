@@ -1,3 +1,5 @@
 .vercel
 .env*
 graphify-out/
+assets/brand/kit/png/
+assets/brand/*.zip
