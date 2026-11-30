@@ -4,7 +4,7 @@ Name field:
 Film Desk Studios
 
 Username:
-@filmdeskstudios
+@filmdeskstudio
 
 Bio (pick one; each is under Instagram's 150-character limit)
 

@@ -38,6 +38,9 @@ Production app for solo filmmakers. Live at https://film-desk.vercel.app. The la
   - Requests go through edge function `fd-gen`, which is signed-in users only and only calls fixed provider hosts.
   - The model list is `AIM` and has not been tested with real keys yet.
 - `js/share.js`: share a film by email, area by area (script, shots, schedule, money, people, places, kit, shoot, wrap). Server RPCs `fd_share_set/del/list`, `fd_shared_list`, `fd_proj_get/patch/stamp` check every read and save. Shared films save only changed parts and refresh every 12 s. Also the owner-only Payments tab (Razorpay keys) and the backup guard that stops an older device copy wiping a newer account copy.
+- `js/simple.js`: the short everyday menu; every other page sits under "All tools".
+- `js/admin.js`: owner-only Admin page (`#/admin`, linked from the Home account menu). Server RPCs `fd_is_app_owner`, `fd_admin_users`, `fd_admin_set_plan`, `fd_admin_payments` check `fd_owners`.
+- `js/fest-data.js`: the festival list (359 festivals) and date maths, shared by `js/festivals.js` and the landing page. A site of `~` means "search for it".
 - `js/studio.js`: brief, planner, AI film desk, Home, touch ripple, and the safety guard (strips script tags from shared data and blocks `javascript:` links).
 - Other files are per area: prepro, shoot, people, team, maps, scout, walkie, writer, festivals, market, print and others.
 
@@ -47,8 +50,12 @@ Production app for solo filmmakers. Live at https://film-desk.vercel.app. The la
 - Edge functions: `fd-gen` (AI relay, verify_jwt + real-user check) and `fd-pay` (Razorpay orders/verify, replay-safe).
 - The edge function source is not in this repo; read it with the Supabase MCP `get_edge_function`.
 
+## Brand
+- Logo: italic Newsreader f under a cream clapper, on flat claret `#9B3423`. Files in `assets/brand/` (logo, icon, favicons); full kit sources in `assets/brand/kit/svg` (PNGs are generated, not committed).
+- Landing page (`index.html`): Instrument Serif display, vermilion `#D9452B`, cream sheets on a maroon frame. Instagram: https://www.instagram.com/filmdeskstudio/ . Footer says Powered by Auzaie (auzaie.com).
+
 ## Rules for every change
-- **Version bump.** When you change any JS or CSS, bump `?v=N` on every asset in `app.html` AND the `fd-vN` cache name in `sw.js`. Currently v=17 / fd-v17.
+- **Version bump.** When you change any JS or CSS, bump `?v=N` on every asset in `app.html` AND the `fd-vN` cache name in `sw.js`. Currently v=18 / fd-v18.
 - **Deploy** from the repo root: `npx --yes vercel deploy --prod --yes`. Add `--force` if new files 404.
 - **Security headers and CSP** are in `vercel.json`. Add any new outside host there or it will be blocked.
 - **Design:**
