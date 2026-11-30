@@ -1,29 +1,88 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/welcome", "destination": "/", "permanent": false },
-    { "source": "/sign-up", "destination": "/signup", "permanent": false },
-    { "source": "/register", "destination": "/signup", "permanent": false },
-    { "source": "/signin", "destination": "/login", "permanent": false }
+    {
+      "source": "/welcome",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/sign-up",
+      "destination": "/signup",
+      "permanent": false
+    },
+    {
+      "source": "/register",
+      "destination": "/signup",
+      "permanent": false
+    },
+    {
+      "source": "/signin",
+      "destination": "/login",
+      "permanent": false
+    }
   ],
   "rewrites": [
-    { "source": "/signup", "destination": "/login" }
+    {
+      "source": "/signup",
+      "destination": "/login"
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" },
-        { "key": "Permissions-Policy", "value": "camera=(self), microphone=(self), geolocation=(self), payment=(self \"https://checkout.razorpay.com\" \"https://api.razorpay.com\"), usb=(), interest-cohort=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://checkout.razorpay.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' data: blob: https://hqatexqeufohkisimqvq.supabase.co wss://hqatexqeufohkisimqvq.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com https://api.razorpay.com https://lumberjack.razorpay.com https://cdnjs.cloudflare.com; worker-src 'self' blob: https://cdnjs.cloudflare.com; frame-src https://api.razorpay.com https://checkout.razorpay.com https://maps.google.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(self), microphone=(self), geolocation=(self), payment=(self \"https://checkout.razorpay.com\" \"https://api.razorpay.com\"), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://checkout.razorpay.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' data: blob: https://hqatexqeufohkisimqvq.supabase.co wss://hqatexqeufohkisimqvq.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com https://api.razorpay.com https://lumberjack.razorpay.com https://cdnjs.cloudflare.com; worker-src 'self' blob: https://cdnjs.cloudflare.com; frame-src https://api.razorpay.com https://checkout.razorpay.com https://maps.google.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+        }
       ]
     },
     {
       "source": "/sw.js",
-      "headers": [ { "key": "Cache-Control", "value": "no-cache" } ]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/console/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://auzaie-os.vercel.app"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }

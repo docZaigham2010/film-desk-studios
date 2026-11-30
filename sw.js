@@ -1,5 +1,5 @@
 // Film Desk Studios: works offline. Network first so updates show at once; the last copy is used when offline.
-const C = 'fd-v18';
+const C = 'fd-v19';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

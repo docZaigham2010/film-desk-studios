@@ -39,6 +39,20 @@ function festList() {
     return true;
   }).sort(by[o.sort] || by.deadline);
 }
+/* ---------- free plan: the first 10 festivals; Pro and Studio see every one ---------- */
+const FEST_FREE = 10;
+const festPaid = () => typeof Auth !== 'undefined' && !!(Auth.plan && /^(pro|studio)$/.test(Auth.plan.plan));
+const _festListAll = festList;
+let festHidden = 0;
+festList = function () { const all = _festListAll(); if (festPaid()) { festHidden = 0; return all; } festHidden = Math.max(0, all.length - FEST_FREE); return all.slice(0, FEST_FREE); };
+const festLock = () => festHidden ? `<div class="fe-lock"><span class="fe-lock-ic">${icon('lock')}</span><div><b>${festHidden} more festival${festHidden === 1 ? '' : 's'} fit your film</b><span>The free plan shows the first ${FEST_FREE}. Pro and Studio show every festival, with reminders before each deadline.</span></div><button class="btn press" data-act="fest-unlock" data-ro="ok">See plans <span class="dot">${icon('right')}</span></button></div>` : '';
+const _festBrowse0 = festBrowse, _festCal0 = festCal;
+festBrowse = (l, o) => _festBrowse0(l, o) + festLock();
+festCal = (l, o) => _festCal0(l, o) + festLock();
+A['fest-unlock'] = () => { S.opts.accTab = 'account'; go('access'); return false; };
+RO_OK.add('fest-unlock');
+setTimeout(() => { if (route === 'festivals') render(); }, 2500); // the plan arrives a moment after the page
+
 V.festivals = {
   title: 'Festivals', icon: 'star',
   badge: () => S.subs.filter(s => ['Shortlist', 'Preparing'].includes(s.status)).map(s => festById(s.festId)).filter(f => { const c = f && festCycle(f); return c && c.next && c.isOpen && c.next.days <= 14; }).length || '',

@@ -91,6 +91,14 @@ async function livePull(force) {
       const r = jsonOf(remote[k]);
       const mineDirty = LIVE.base[k] !== undefined ? jsonOf(S[k]) !== LIVE.base[k] : (!SH.me && ownerLocalNewer);
       if (!mineDirty && jsonOf(S[k]) !== r) { S[k] = JSON.parse(r); changed = true; }
+      else if (mineDirty && LIVE.first) {
+        // this device wins, but never with blanks: an empty list or an empty detail takes the account copy
+        const rv = remote[k], lv = S[k];
+        if (Array.isArray(lv) && !lv.length && Array.isArray(rv) && rv.length) { S[k] = JSON.parse(r); changed = true; }
+        else if (lv && rv && typeof lv === 'object' && typeof rv === 'object' && !Array.isArray(lv) && !Array.isArray(rv)) {
+          Object.keys(rv).forEach(f => { const x = lv[f]; if ((x === undefined || x === '' || x === null || (Array.isArray(x) && !x.length)) && rv[f] !== '' && rv[f] != null) { lv[f] = rv[f]; changed = true; } });
+        }
+      }
       LIVE.base[k] = r;
     });
     if (changed || LIVE.first) { PATCHES.forEach(f => { try { f(S); } catch (e) { console.error(e); } }); }
@@ -371,3 +379,28 @@ CMDK_SRC.push(items => { items.push({ t: 'Share this film', s: 'Add people by em
 /* deleting a film stops any backup or live save that is still waiting */
 const _prDeleteSh = prDelete;
 prDelete = function (id) { if (id === PR.cur) { clearTimeout(cloudT2); clearTimeout(LIVE.t); LIVE.ctx = null; } return _prDeleteSh(id); };
+
+/* ---------- first login with a password someone else set: ask for a new one ---------- */
+setTimeout(async () => {
+  const t = await token(); if (!t) return;
+  const r = await fetch(`${SB_URL}/auth/v1/user`, { headers: { apikey: SB_KEY, Authorization: `Bearer ${t}` } }).catch(() => null);
+  const u = r && r.ok ? await r.json() : null;
+  if (!u || !(u.user_metadata || {}).fd_must_change_password) return;
+  const draw = msg => openDlg(`<h3>Choose your own password</h3><div class="sub">Your account was set up for you with a starter password. Pick a new one only you know.</div>
+    <form data-form="pw-new" data-ro="ok" class="acc-form" style="max-width:none">
+      <input class="field" name="p1" type="password" minlength="8" required placeholder="New password (8 or more characters)" autocomplete="new-password">
+      <input class="field" name="p2" type="password" minlength="8" required placeholder="Type it again" autocomplete="new-password">
+      ${msg ? `<p class="hint" style="color:var(--accent);margin:0">${esc(msg)}</p>` : ''}
+      <div class="dlg-foot"><span></span><button class="btn press">Save password <span class="dot">${icon('right')}</span></button></div></form>`, { rerender: () => draw(msg) });
+  FORMS['pw-new'] = f => {
+    const d = Object.fromEntries(new FormData(f));
+    if (d.p1 !== d.p2) { draw('The two passwords are not the same'); return false; }
+    const b = f.querySelector('button'); b.disabled = true;
+    token().then(tk => fetch(`${SB_URL}/auth/v1/user`, { method: 'PUT', headers: { apikey: SB_KEY, Authorization: `Bearer ${tk}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ password: d.p1 }) }))
+      .then(async res => { if (!res.ok) { const j = await res.json().catch(() => ({})); throw new Error(j.msg || j.message || 'Could not save it'); } return arpc('fd_password_changed'); })
+      .then(() => { closeDlg(); toast('Password saved'); })
+      .catch(e => { b.disabled = false; draw(/same|different/i.test(e.message) ? 'Pick a password different from the starter one' : e.message); });
+    return false;
+  };
+  draw('');
+}, 1600);
