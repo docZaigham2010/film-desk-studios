@@ -153,9 +153,12 @@ function drawLogin(msg) {
     <input class="field" name="u" placeholder="Username or email" autocomplete="username" required><input class="field" name="p" type="password" placeholder="Password" autocomplete="current-password" required>
     <button class="btn red press">Log in</button>${msg ? `<p class="err">${esc(msg)}</p>` : ''}</form>`;
   $('#lf').onsubmit = async e => {
-    e.preventDefault(); const f = new FormData(e.target); let u = String(f.get('u')).trim(); if (!u.includes('@')) u = u.toLowerCase() + '@auzaie-os.local';
+    e.preventDefault(); const f = new FormData(e.target); let u = String(f.get('u')).trim().toLowerCase(), pw = String(f.get('p'));
+    // same as Auzaie OS (lib/auth.ts): username -> internal address, password gets the ax:: prefix
+    if (!u.includes('@')) u = u.replace(/[^a-z0-9._-]/g, '') + '@auzaie-os.local';
+    if (u.endsWith('@auzaie-os.local')) pw = 'ax::' + pw;
     const b = e.target.querySelector('button'); b.disabled = true;
-    const r = await fetch(`${SB}/auth/v1/token?grant_type=password`, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ email: u, password: f.get('p') }) });
+    const r = await fetch(`${SB}/auth/v1/token?grant_type=password`, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ email: u, password: pw }) });
     const j = await r.json().catch(() => ({}));
     if (!r.ok || !j.access_token) { b.disabled = false; drawLogin('That username or password is not right.'); return; }
     localStorage.setItem(OWN, JSON.stringify(j)); sess = { ...j, from: OWN }; load();
