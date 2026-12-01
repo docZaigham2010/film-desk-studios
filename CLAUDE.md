@@ -55,7 +55,7 @@ Production app for solo filmmakers. Live at https://film-desk.vercel.app. The la
 
 ## Brand
 - Logo: italic Newsreader f under a cream clapper, on flat claret `#9B3423`. Files in `assets/brand/` (logo, icon, favicons); full kit sources in `assets/brand/kit/svg` (PNGs are generated, not committed).
-- Landing page (`index.html`): Newsreader light serif, warm light-table palette, claret `#9B3423`, grease-pencil red `#D2382A`. Instagram: https://www.instagram.com/filmdeskstudio/ . Landing concept: a contact sheet on a light table with a loupe and grease-pencil marks. Do not mention Kashmir/Srinagar on the site. Footer says Powered by Auzaie (auzaie.com).
+- Landing page (`index.html`): Newsreader light serif, warm light-table palette, claret `#9B3423`, grease-pencil red `#D2382A`. Instagram: https://www.instagram.com/filmdeskstudio/ . Landing concept: a contact sheet on a light table with a loupe and grease-pencil marks (circle, ticks, crosses), then an edit suite (program monitor + scrubbable timeline: Write, Plan, Shoot, Release), sharing demo, laurel wall, price tags, and end credits that roll into the sign-up. Do not mention Kashmir/Srinagar on the site. Footer says Powered by Auzaie (auzaie.com).
 
 ## Rules for every change
 - **Version bump.** When you change any JS or CSS, bump `?v=N` on every asset in `app.html` AND the `fd-vN` cache name in `sw.js`. Currently v=19 / fd-v19.

@@ -64,7 +64,7 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke
 /* ---------- hero ---------- */
 .hero{min-height:100svh;padding-top:72px;display:flex;align-items:center}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;width:100%;padding-top:30px;padding-bottom:50px}
-h1{margin:18px 0 24px;font:300 clamp(52px,6.6vw,100px)/.95 var(--serif);letter-spacing:-.035em}
+h1{margin:18px 0 24px;font:300 clamp(52px,5.8vw,88px)/.95 var(--serif);letter-spacing:-.035em}
 h1 em{font-weight:400;color:var(--claret)}
 h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
 h1 .ln>span{display:inline-block;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
@@ -226,6 +226,106 @@ footer nav a:hover{color:var(--ink)}
 .powered{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .powered b{font:italic 400 18px var(--serif)}
 
+/* ---------- edit suite ---------- */
+.suite{background:#120E0B;border-radius:30px;padding:22px;box-shadow:0 60px 100px -60px rgba(40,22,10,.8),0 0 0 1px rgba(244,235,221,.06) inset;color:var(--cream)}
+.monitor{position:relative;aspect-ratio:16/8;border-radius:16px;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#2A211A,#0B0907);box-shadow:inset 0 0 0 1px rgba(244,235,221,.08)}
+.mon-top{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;padding:14px 18px;font:500 12px var(--mono);letter-spacing:.12em;color:rgba(244,235,221,.7);z-index:3}
+.mon-tc{color:#F2C98A;text-shadow:0 0 10px rgba(242,180,100,.4)}
+.scene{position:absolute;inset:0;padding:54px 6% 6%;display:flex;gap:4%;align-items:center;justify-content:center;opacity:0;transform:scale(1.03);transition:opacity .5s var(--ease),transform .7s var(--ease);pointer-events:none}
+.scene.on{opacity:1;transform:none}
+.page{flex:0 1 46%;background:var(--paper);color:#3a332a;border-radius:4px;padding:5% 6%;aspect-ratio:8.5/11;max-height:100%;box-shadow:0 20px 40px -20px rgba(0,0,0,.7);font:clamp(9px,1.05vw,13px)/1.65 var(--type);position:relative;overflow:hidden}
+.page .typed{white-space:pre-wrap}
+.caret{display:inline-block;width:.55em;height:1.1em;background:#3a332a;vertical-align:text-bottom;animation:blinkc 1s steps(1) infinite}
+@keyframes blinkc{50%{opacity:0}}
+.side-note{display:grid;gap:4px;font-size:13px;color:rgba(244,235,221,.65)}
+.side-note span{font:300 clamp(36px,4vw,56px)/1 var(--serif);color:var(--cream);margin-bottom:10px}
+.boards{flex:0 1 52%;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pn{background:#FBF6EC;border-radius:3px;aspect-ratio:3/2;position:relative;opacity:0;transform:translateY(8px) rotate(-1deg)}
+.scene.on .pn{animation:pnIn .5s var(--spring) forwards;animation-delay:var(--d)}
+@keyframes pnIn{to{opacity:1;transform:none}}
+.pn svg{position:absolute;inset:8% 8% 22%;width:84%;height:70%}
+.pn small{position:absolute;left:6px;bottom:3px;font:500 clamp(6px,.65vw,9px) var(--mono);color:#7A6F63}
+.shotlist{flex:0 1 34%;display:grid;gap:8px;font-size:clamp(11px,1vw,14px);color:rgba(244,235,221,.8)}
+.shotlist div{padding:9px 12px;border-radius:10px;background:rgba(244,235,221,.06);opacity:0}
+.scene.on .shotlist div{animation:pnIn .5s var(--spring) forwards}
+.scene.on .shotlist div:nth-child(2){animation-delay:.12s}.scene.on .shotlist div:nth-child(3){animation-delay:.24s}.scene.on .shotlist div:nth-child(4){animation-delay:.36s}
+.shotlist b{color:#F2C98A;font:500 12px var(--mono);margin-right:6px}
+.call{flex:0 1 44%;background:var(--paper);color:var(--ink);border-radius:14px;padding:4% 5%;box-shadow:0 20px 40px -20px rgba(0,0,0,.7)}
+.call-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}.call-h b{font:400 clamp(18px,1.8vw,26px) var(--serif)}.call-h span{font-size:12px;color:var(--muted)}
+.call-r{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line);font-size:clamp(11px,1vw,14px);opacity:0}
+.scene.on .call-r{animation:pnIn .45s var(--spring) forwards}
+.scene.on .call-r:nth-child(3){animation-delay:.1s}.scene.on .call-r:nth-child(4){animation-delay:.2s}.scene.on .call-r:nth-child(5){animation-delay:.3s}.scene.on .call-r:nth-child(6){animation-delay:.4s}
+.call-r span{color:var(--muted)}
+.minislate{flex:0 1 30%}
+.ms-stick{height:clamp(18px,2.2vw,30px);border-radius:6px 6px 2px 2px;background:repeating-linear-gradient(-58deg,#F4EBDD 0 16px,#1C130F 16px 32px);transform-origin:8px 100%;transform:rotate(-24deg)}
+.scene.on .ms-stick{animation:msClap 2.4s 1s infinite}
+@keyframes msClap{0%,70%{transform:rotate(-24deg)}78%{transform:rotate(0)}100%{transform:rotate(-24deg)}}
+.ms-board{background:#241C16;border-radius:0 0 10px 10px;padding:10px 12px;display:grid;gap:4px;font:500 clamp(10px,1vw,13px) var(--mono);color:var(--cream);box-shadow:inset 0 0 0 1px rgba(244,235,221,.12)}
+.ms-board b{color:#F2C98A}
+.laurel-big{display:flex;align-items:center;gap:14px;color:var(--gold);font:italic 400 clamp(24px,3vw,44px)/1.05 var(--serif);text-align:center}
+.laurel-big svg{width:clamp(50px,6vw,90px);height:clamp(80px,9vw,140px);color:var(--gold)}
+.laurel-big svg:last-child{transform:scaleX(-1)}
+.stamp{position:absolute;right:12%;top:26%;font:700 clamp(16px,2vw,28px) var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--pencil);border:3px solid var(--pencil);border-radius:8px;padding:6px 14px;transform:rotate(-12deg) scale(2.4);opacity:0}
+.scene.on .stamp{animation:stampIn .5s 1s cubic-bezier(.5,1.6,.6,1) forwards}
+@keyframes stampIn{to{opacity:.9;transform:rotate(-12deg) scale(1)}}
+.rel-note{position:absolute;left:6%;bottom:8%;display:flex;align-items:baseline;gap:10px;font-size:13px;color:rgba(244,235,221,.65)}
+.rel-note b{font:300 clamp(28px,3vw,44px) var(--serif);color:var(--cream)}
+.timeline{position:relative;margin-top:16px;border-radius:14px;background:#0C0A08;padding:28px 12px 12px;box-shadow:inset 0 0 0 1px rgba(244,235,221,.06);touch-action:none;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.ruler{position:absolute;left:52px;right:12px;top:6px;height:16px;font:500 9.5px var(--mono);color:rgba(244,235,221,.4)}
+.ruler i{position:absolute;top:10px;width:1px;height:6px;background:rgba(244,235,221,.25)}
+.ruler span{position:absolute;top:-1px;transform:translateX(-50%)}
+.track{display:flex;align-items:center;gap:8px;height:42px;margin-top:6px}
+.tname{width:32px;flex:none;font:500 11px var(--mono);color:rgba(244,235,221,.45);text-align:center}
+.lane{position:relative;flex:1;height:100%;border-radius:8px;background:rgba(244,235,221,.03)}
+.clip{position:absolute;top:3px;bottom:3px;border:0;border-radius:7px;color:#1A130E;font:600 12.5px var(--sans);text-align:left;padding:0 12px;cursor:pointer;transition:filter .2s,box-shadow .3s}
+.clip.c0{left:0;width:24.6%;background:#E8C79A}.clip.c1{left:25.2%;width:24.6%;background:#D9A27D}.clip.c2{left:50.4%;width:24.6%;background:#C9786A}.clip.c3{left:75.6%;width:24.4%;background:#B8914F}
+.clip.on{box-shadow:0 0 0 2px var(--cream)}
+.clip:hover{filter:brightness(1.08)}
+.title-clip{position:absolute;top:8px;bottom:8px;border-radius:6px;background:rgba(122,111,170,.55);color:#EDE8FF;font:500 10.5px var(--mono);padding:0 8px;display:flex;align-items:center;white-space:nowrap;overflow:hidden}
+.wave{position:absolute;inset:4px 0;width:100%;height:calc(100% - 8px)}
+.playhead{position:absolute;top:2px;bottom:6px;width:2px;background:var(--pencil);left:52px;pointer-events:none;box-shadow:0 0 12px rgba(210,56,42,.6)}
+.playhead i{position:absolute;top:-2px;left:-7px;width:16px;height:14px;background:var(--pencil);clip-path:polygon(0 0,100% 0,100% 60%,50% 100%,0 60%)}
+.suite-foot{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:13px;color:rgba(244,235,221,.55)}
+.suite-foot .ib{width:42px;height:42px;border-radius:50%;border:1px solid rgba(244,235,221,.2);background:transparent;color:var(--cream);display:grid;place-items:center;cursor:pointer}
+/* ---------- credits ---------- */
+.credits{background:#0E0B09;color:var(--cream);position:relative;overflow:hidden;padding:0 0 120px}
+.roll-wrap{height:min(88vh,760px);overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent)}
+.roll{position:absolute;left:0;right:0;top:100%;text-align:center;padding:0 20px;will-change:transform}
+.cr-pre{font:500 12px var(--mono);letter-spacing:.24em;text-transform:uppercase;color:#B9A98F;margin:0}
+.cr-title{font:300 clamp(44px,6vw,86px)/1 var(--serif);letter-spacing:-.02em;margin:14px 0 70px}
+.roll dl{margin:0 auto;max-width:640px;display:grid;gap:22px}
+.roll dl div{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:baseline}
+.roll dt{text-align:right;font:500 11.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#B9A98F}
+.roll dd{margin:0;text-align:left;font:400 clamp(19px,1.8vw,24px) var(--serif)}
+.cr-auz{font:italic 400 clamp(40px,5vw,64px) var(--serif);margin:8px 0 0;color:#E08A6E}
+.cr-end{text-align:center;padding:40px 20px 0}
+.cr-end .eb{color:#B9A98F;justify-content:center}.cr-end .eb::after{content:"";width:22px;height:1px;background:currentColor}
+.cr-end h2{font-size:clamp(64px,11vw,170px);line-height:.9;margin:18px 0 20px;color:var(--cream)}
+.cr-end h2 em{color:#E08A6E}
+.cr-end .sub{color:rgba(244,235,221,.7);margin:0 auto 32px}
+.cr-end .btn{background:var(--cream);color:var(--ink)}
+.cr-end .igl{color:rgba(244,235,221,.7)}
+/* hero: more grease pencil */
+.mark{position:absolute;pointer-events:none;z-index:3;overflow:visible}
+.mark path{fill:none;stroke:var(--pencil);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);opacity:.85}
+.mark.go path{animation:draw .6s cubic-bezier(.6,.1,.3,1) forwards}
+.mark.go path:nth-child(2){animation-delay:.35s}
+@media (max-width:760px){
+  .suite{padding:12px;border-radius:22px;margin:0 -6px}
+  .monitor{aspect-ratio:4/5}
+  .scene{flex-direction:column;padding:48px 7% 7%;gap:12px}
+  .page{flex:none;width:76%;aspect-ratio:auto;height:62%}
+  .side-note{grid-template-columns:auto auto auto auto;gap:4px 10px;align-items:baseline}.side-note span{font-size:28px;margin:0}
+  .boards{width:100%;grid-template-columns:repeat(2,1fr)}.scene[data-s="1"] .shotlist{display:none}.scene[data-s="1"] .pn:nth-child(n+5){display:none}
+  .call{width:100%}.minislate{width:60%;margin-top:26px}
+  .laurel-big{font-size:28px}
+  .rel-note{left:7%;right:7%}
+  .ruler{left:44px}.tname{width:24px}.playhead{left:44px}
+  .clip{font-size:11px;padding:0 6px}
+  .title-clip{font-size:9px}
+  .roll dl div{grid-template-columns:1fr;gap:2px}.roll dt,.roll dd{text-align:center}
+}
+
 /* ---------- phone ---------- */
 @media (max-width:1000px){
   .hero .wrap,.head,.share,.faq{grid-template-columns:1fr}
@@ -262,6 +362,9 @@ footer nav a:hover{color:var(--ink)}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-laurel-l" viewBox="0 0 40 70"><g fill="currentColor"><path d="M34 66C14 60 4 42 8 14c2 1 3 3 3 5 0 18 8 34 23 41Z"/><ellipse cx="9" cy="12" rx="3.2" ry="7" transform="rotate(-15 9 12)"/><ellipse cx="6" cy="26" rx="3.2" ry="7" transform="rotate(-40 6 26)"/><ellipse cx="8" cy="40" rx="3.2" ry="7" transform="rotate(-62 8 40)"/><ellipse cx="15" cy="52" rx="3.2" ry="7" transform="rotate(-82 15 52)"/><ellipse cx="25" cy="61" rx="3.2" ry="7" transform="rotate(-100 25 61)"/></g></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-laurel" viewBox="0 0 100 100"><g fill="currentColor"><path d="M50 92C26 86 10 66 12 38c3 1 4 4 4 7 1 20 12 36 34 44Z"/><path d="M50 92c24-6 40-26 38-54-3 1-4 4-4 7-1 20-12 36-34 44Z"/><ellipse cx="16" cy="30" rx="4" ry="9" transform="rotate(-20 16 30)"/><ellipse cx="13" cy="47" rx="4" ry="9" transform="rotate(-55 13 47)"/><ellipse cx="18" cy="64" rx="4" ry="9" transform="rotate(-75 18 64)"/><ellipse cx="29" cy="78" rx="4" ry="9" transform="rotate(-100 29 78)"/><ellipse cx="84" cy="30" rx="4" ry="9" transform="rotate(20 84 30)"/><ellipse cx="87" cy="47" rx="4" ry="9" transform="rotate(55 87 47)"/><ellipse cx="82" cy="64" rx="4" ry="9" transform="rotate(75 82 64)"/><ellipse cx="71" cy="78" rx="4" ry="9" transform="rotate(100 71 78)"/></g></symbol>
@@ -310,25 +413,23 @@ footer nav a:hover{color:var(--ink)}
 </section>
 
 <section class="sec" id="selects"><div class="wrap">
-  <div class="head"><div><span class="eb reveal">The selects</span><h2 class="reveal d1">Everything a film needs. <em>Nothing it doesn't.</em></h2></div><p class="sub reveal d2">Write it, plan it, shoot it, send it out. Each part opens with only what you need today, and the next thing to do is always waiting on the first screen.</p></div>
-  <div class="reel reveal">
-    <div class="sel-card"><div class="big"><div class="shot typed"><b>INT. KITCHEN – DAWN</b><br><br>Rain at the window. MEERA, 24, waits for a kettle that never seems to boil.<br><span class="c">MEERA</span><span class="c">One more take.</span></div></div>
-      <div class="cap"><span>01</span><h3>Write</h3></div><p>Write the script here or bring in Final Draft, Fountain or a PDF. Scenes and characters fill in by themselves.</p></div>
-    <div class="sel-card"><div class="big"><div class="shot"><div class="board">
-      <div><svg viewBox="0 0 60 45"><path d="M6 38 L20 20 L32 30 L44 14 L56 38" fill="none" stroke="#2A221C" stroke-width="1.5"/><circle cx="46" cy="10" r="4" fill="none" stroke="#2A221C"/></svg><small>12A WIDE</small></div>
-      <div><svg viewBox="0 0 60 45"><circle cx="30" cy="18" r="8" fill="none" stroke="#2A221C" stroke-width="1.5"/><path d="M16 44 C18 30 42 30 44 44" fill="none" stroke="#2A221C" stroke-width="1.5"/></svg><small>12B CLOSE</small></div>
-      <div><svg viewBox="0 0 60 45"><rect x="12" y="14" width="22" height="16" fill="none" stroke="#2A221C" stroke-width="1.5"/><path d="M34 22 H50 M44 16 L50 22 L44 28" fill="none" stroke="#D2382A" stroke-width="1.5"/></svg><small>12C INSERT</small></div>
-      <div><svg viewBox="0 0 60 45"><path d="M0 34 H60 M10 34 V20 H22 V34 M30 34 V12 H46 V34" fill="none" stroke="#2A221C" stroke-width="1.5"/></svg><small>13 EST.</small></div>
-      <div><svg viewBox="0 0 60 45"><circle cx="22" cy="20" r="6" fill="none" stroke="#2A221C" stroke-width="1.5"/><circle cx="40" cy="22" r="6" fill="none" stroke="#2A221C" stroke-width="1.5"/></svg><small>13A TWO</small></div>
-      <div><svg viewBox="0 0 60 45"><path d="M10 36 Q30 6 50 36" fill="none" stroke="#2A221C" stroke-width="1.5"/></svg><small>13B CRANE</small></div>
-    </div></div></div>
-      <div class="cap"><span>02</span><h3>Plan</h3></div><p>Shot list, storyboards and the schedule, built from your script. Move a scene and the days move with it.</p></div>
-    <div class="sel-card"><div class="big"><div class="shot"><div class="row"><b>Crew call</b><span>06:30</span></div><div class="row"><b>Shooting call</b><span>08:00</span></div><div class="row"><b>Lunch</b><span>13:00</span></div><div class="row"><b>Sunset</b><span>17:42</span></div><div class="row"><b>Scenes</b><span>12, 14, 15</span></div><div class="row"><b>Slate</b><span>Roll A001 · Take 4</span></div></div></div>
-      <div class="cap"><span>03</span><h3>Shoot</h3></div><p>Call sheets, the slate, timers and the walkie-talkie, on the phone already in everyone's pocket.</p></div>
-    <div class="sel-card"><div class="big"><div class="shot"><div class="bars"><label>Camera<i><b style="width:78%"></b></i><span>₹3,80,000</span></label><label>Locations<i><b style="width:46%"></b></i><span>₹1,20,000</span></label><label>Food<i><b style="width:30%"></b></i><span>₹65,000</span></label><label>Travel<i><b style="width:58%"></b></i><span>₹90,000</span></label><label>Post<i><b style="width:22%"></b></i><span>₹40,000</span></label></div></div></div>
-      <div class="cap"><span>04</span><h3>Money</h3></div><p>A budget that adds itself up as you go, with expenses and crew hours in the same place.</p></div>
-    <div class="sel-card"><div class="big"><div class="shot"><div class="laurel"><svg class="i"><use href="#i-laurel"/></svg><span>Official<br>Selection</span></div></div></div>
-      <div class="cap"><span>05</span><h3>Release</h3></div><p>Find the festivals your film can actually enter and track every submission, fee and reply.</p></div>
+  <div class="head"><div><span class="eb reveal">The edit suite</span><h2 class="reveal d1">Scrub through <em>your film.</em></h2></div><p class="sub reveal d2">Four stages, cut together on one timeline. Drag the playhead, or let it play. This is what Film Desk does at each point of making a film.</p></div>
+  <div class="suite reveal" id="suite">
+    <div class="monitor" id="monitor">
+      <div class="mon-top"><span class="mon-clip" id="monClip">01 · WRITE</span><span class="mon-tc" id="monTc">00:00:00:00</span></div>
+      <div class="scene on" data-s="0"><div class="page"><div class="typed" id="typeOut"></div><span class="caret"></span></div><div class="side-note"><b>Scenes found</b><span id="scCount">0</span><b>Characters</b><span id="chCount">0</span></div></div>
+      <div class="scene" data-s="1"><div class="boards"><div class="pn" style="--d:0ms"><svg viewBox="0 0 60 40"><path d="M4 34 L18 18 L28 26 L40 12 L56 34" fill="none" stroke="#2A221C" stroke-width="1.4"/><circle cx="46" cy="9" r="3.5" fill="none" stroke="#2A221C" stroke-width="1.2"/></svg><small>12A WIDE</small></div><div class="pn" style="--d:120ms"><svg viewBox="0 0 60 40"><circle cx="30" cy="15" r="7" fill="none" stroke="#2A221C" stroke-width="1.4"/><path d="M17 40 C19 27 41 27 43 40" fill="none" stroke="#2A221C" stroke-width="1.4"/></svg><small>12B CLOSE</small></div><div class="pn" style="--d:240ms"><svg viewBox="0 0 60 40"><rect x="12" y="12" width="20" height="14" fill="none" stroke="#2A221C" stroke-width="1.4"/><path d="M32 19 H48 M42 13 L48 19 L42 25" fill="none" stroke="#D2382A" stroke-width="1.4"/></svg><small>12C INSERT</small></div><div class="pn" style="--d:360ms"><svg viewBox="0 0 60 40"><path d="M0 30 H60 M8 30 V18 H20 V30 M28 30 V10 H44 V30" fill="none" stroke="#2A221C" stroke-width="1.4"/></svg><small>13 EST.</small></div><div class="pn" style="--d:480ms"><svg viewBox="0 0 60 40"><circle cx="22" cy="18" r="5" fill="none" stroke="#2A221C" stroke-width="1.4"/><circle cx="40" cy="20" r="5" fill="none" stroke="#2A221C" stroke-width="1.4"/></svg><small>13A TWO</small></div><div class="pn" style="--d:600ms"><svg viewBox="0 0 60 40"><path d="M8 34 Q30 4 52 34" fill="none" stroke="#2A221C" stroke-width="1.4"/><circle cx="30" cy="19" r="2" fill="#D2382A"/></svg><small>13B CRANE</small></div></div><div class="shotlist"><div><b>12A</b> Wide · 24mm · dolly in</div><div><b>12B</b> Close · 85mm · handheld</div><div><b>12C</b> Insert · 50mm · static</div><div><b>13</b> Establishing · drone</div></div></div>
+      <div class="scene" data-s="2"><div class="call"><div class="call-h"><b>Call sheet</b><span>Day 3 of 12</span></div><div class="call-r"><span>Crew call</span><b>06:30</b></div><div class="call-r"><span>Shooting call</span><b>08:00</b></div><div class="call-r"><span>Lunch</span><b>13:00</b></div><div class="call-r"><span>Sunset</span><b>17:42</b></div><div class="call-r"><span>Scenes</span><b>12, 14, 15</b></div></div><div class="minislate"><div class="ms-stick"></div><div class="ms-board"><span>ROLL A001</span><span>SC 12</span><span>TAKE <b id="msTake">1</b></span></div></div></div>
+      <div class="scene" data-s="3"><div class="laurel-big"><svg><use href="#i-laurel-l"/></svg><span>Official<br>Selection</span><svg><use href="#i-laurel-l"/></svg></div><div class="stamp" id="stamp">Accepted</div><div class="rel-note"><b id="relN">359</b><span>festivals checked against your film</span></div></div>
+    </div>
+    <div class="timeline" id="tl">
+      <div class="ruler" id="ruler"></div>
+      <div class="track"><span class="tname">V2</span><div class="lane"><div class="title-clip" style="left:2%;width:20%">Title · Draft one</div><div class="title-clip" style="left:52%;width:22%">Lower third · Day 3</div></div></div>
+      <div class="track"><span class="tname">V1</span><div class="lane"><button class="clip c0" data-i="0">Write</button><button class="clip c1" data-i="1">Plan</button><button class="clip c2" data-i="2">Shoot</button><button class="clip c3" data-i="3">Release</button></div></div>
+      <div class="track"><span class="tname">A1</span><div class="lane"><svg class="wave" id="wave" preserveAspectRatio="none"></svg></div></div>
+      <div class="playhead" id="ph"><i></i></div>
+    </div>
+    <div class="suite-foot"><button class="ib press" id="play" aria-label="Play or pause"><svg class="i"><use href="#i-pause"/></svg></button><span>Drag the playhead, or tap a clip</span></div>
   </div>
 </div></section>
 
@@ -366,13 +467,22 @@ footer nav a:hover{color:var(--ink)}
   </div>
 </div></section>
 
-<section class="wrapup light"><div class="wrap" style="position:relative">
-  <span class="eb reveal">Last shot of the day</span>
-  <h2 class="reveal d1">That's a <em>wrap.</em></h2>
-  <p class="sub reveal d2">Your next film is already in you. Give it a desk.</p>
-  <a class="btn press reveal d3" href="/signup">Start your film, free <span class="dot"><svg class="i"><use href="#i-right"/></svg></span></a>
-  <a class="igl reveal d3" href="https://www.instagram.com/filmdeskstudio/" target="_blank" rel="noopener"><svg class="i"><use href="#i-ig"/></svg>Follow the shoots @filmdeskstudio</a>
-</div></section>
+<section class="credits" id="credits">
+  <div class="roll-wrap"><div class="roll" id="roll">
+    <p class="cr-pre">A Film Desk Studios production</p>
+    <h3 class="cr-title">Your Next Film</h3>
+    <dl>
+      <div><dt>Written by</dt><dd>You</dd></div><div><dt>Directed by</dt><dd>You</dd></div><div><dt>Produced by</dt><dd>You, and the people you share it with</dd></div>
+      <div><dt>Script and story</dt><dd>Film Desk Writer</dd></div><div><dt>Shot list and storyboards</dt><dd>Film Desk Plan</dd></div><div><dt>Schedule</dt><dd>The Stripboard</dd></div><div><dt>Budget</dt><dd>Adds itself up</dd></div>
+      <div><dt>Call sheets</dt><dd>Sent before sunrise</dd></div><div><dt>Slate</dt><dd>Every phone on set</dd></div><div><dt>Walkie-talkie</dt><dd>Press and talk</dd></div><div><dt>Festival research</dt><dd id="crFest">359 festivals</dd></div>
+      <div><dt>Catering</dt><dd>Not included, sadly</dd></div><div><dt>No films were harmed</dt><dd>in the making of this page</dd></div>
+    </dl>
+    <p class="cr-pre" style="margin-top:70px">Powered by</p><p class="cr-auz">Auzaie</p>
+  </div></div>
+  <div class="cr-end"><span class="eb">That's a wrap</span><h2>Roll <em>camera.</em></h2><p class="sub">Your next film is already in you. Give it a desk.</p>
+    <a class="btn press" href="/signup">Start your film, free <span class="dot"><svg class="i"><use href="#i-right"/></svg></span></a>
+    <a class="igl" href="https://www.instagram.com/filmdeskstudio/" target="_blank" rel="noopener"><svg class="i"><use href="#i-ig"/></svg>Follow the shoots @filmdeskstudio</a></div>
+</section>
 
 <footer><div class="wrap">
   <a class="logo" href="/" style="margin:0"><img src="/assets/icon.svg" alt="">Film Desk <em>Studios</em></a>
@@ -425,6 +535,80 @@ footer nav a:hover{color:var(--ink)}
   /* reveal */
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   $$('.reveal').forEach(el => io.observe(el));
+
+  /* more grease pencil: ticks and crosses after the circle */
+  (() => {
+    const fr = [...document.querySelectorAll('#sheet > .strip .fr')];
+    const marks = [[2, 'tick'], [9, 'cross'], [6, 'tick'], [15, 'cross']];
+    marks.forEach(([i, kind], n) => {
+      const f = fr[i]; if (!f) return;
+      const m = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); m.setAttribute('class', 'mark'); m.setAttribute('viewBox', '0 0 40 40');
+      m.innerHTML = kind === 'tick' ? '<path d="M8 22 L17 31 L34 9" style="--len:50"/>' : '<path d="M9 9 L31 31" style="--len:32"/><path d="M31 9 L9 31" style="--len:32"/>';
+      const place = () => { const s = sheet.getBoundingClientRect(), r = f.getBoundingClientRect(), z = r.height * .62; Object.assign(m.style, { width: z + 'px', height: z + 'px', left: (r.left - s.left + r.width - z * .8) + 'px', top: (r.top - s.top - z * .25) + 'px' }); };
+      sheet.appendChild(m); place(); addEventListener('resize', place);
+      setTimeout(() => m.classList.add('go'), reduce ? 0 : 2400 + n * 420);
+    });
+  })();
+
+  /* the edit suite: a timeline you can scrub */
+  (() => {
+    const tl = $('#tl'), ph = $('#ph'), scenes = $$('#monitor .scene'), clips = $$('#tl .clip'), playBtn = $('#play');
+    if (!tl) return;
+    const NAMES = ['01 · WRITE', '02 · PLAN', '03 · SHOOT', '04 · RELEASE'], LEN = 24; // seconds of "film"
+    const SCRIPT = 'INT. KITCHEN - DAWN\n\nRain at the window. MEERA, 24, waits for a kettle that never seems to boil.\n\n              MEERA\n      One more take.\n\nEXT. ROOFTOP - NIGHT\n\nThe city hums below. KABIR lights a match.';
+    // ruler and waveform
+    $('#ruler').innerHTML = [...Array(13)].map((_, i) => `<i style="left:${i / 12 * 100}%"></i>${i % 3 === 0 ? `<span style="left:${i / 12 * 100}%">00:${String(i * 2).padStart(2, '0')}</span>` : ''}`).join('');
+    const wave = $('#wave'); let d = 'M0 50'; for (let x = 0; x <= 400; x += 2) { const a = 8 + Math.abs(Math.sin(x * .09) * 24 + Math.sin(x * .023) * 14) * (x % 100 < 8 ? .2 : 1); d += ` M${x} ${50 - a / 2} L${x} ${50 + a / 2}`; }
+    wave.setAttribute('viewBox', '0 0 400 100'); wave.innerHTML = `<path d="${d}" stroke="#7FB08A" stroke-opacity=".6" stroke-width="1.2"/>`;
+    let t = 0, cur = -1, playing = !reduce, dragging = false, typed = 0, last = performance.now(), visible = false;
+    const lane = () => { const a = tl.querySelector('.lane').getBoundingClientRect(), b = tl.getBoundingClientRect(); return { x: a.left - b.left, w: a.width }; };
+    const tc = s => { const f = Math.floor(s * 24) % 24, sec = Math.floor(s); return `00:00:${String(sec).padStart(2, '0')}:${String(f).padStart(2, '0')}`; };
+    function show(i) {
+      if (i === cur) return; cur = i;
+      scenes.forEach((s, k) => s.classList.toggle('on', k === i)); clips.forEach((c, k) => c.classList.toggle('on', k === i));
+      $('#monClip').textContent = NAMES[i];
+      if (i === 0) typed = 0;
+      if (i === 2) { const n = $('#msTake'); n.textContent = 1; clearInterval(show.tk); show.tk = setInterval(() => { if (cur === 2) n.textContent = +n.textContent % 9 + 1; }, 2400); }
+      if (i === 3 && typeof FESTS !== 'undefined') $('#relN').textContent = FESTS.length;
+    }
+    function paint() {
+      const { x, w } = lane(); ph.style.left = (x + w * t / LEN) + 'px';
+      $('#monTc').textContent = tc(t);
+      const i = Math.min(3, Math.floor(t / (LEN / 4))); show(i);
+      if (i === 0) { // the script types itself as the playhead moves through Write
+        const k = Math.floor(SCRIPT.length * Math.min(1, (t % (LEN / 4)) / (LEN / 4 * .85)));
+        if (k !== typed) { typed = k; const s = SCRIPT.slice(0, k); $('#typeOut').textContent = s; $('#scCount').textContent = (s.match(/(INT|EXT)\./g) || []).length; $('#chCount').textContent = ['MEERA', 'KABIR'].filter(n => s.includes(n)).length; }
+      }
+    }
+    function loop(now) {
+      const dt = Math.min(.1, (now - last) / 1000); last = now;
+      if (playing && !dragging && visible) { t = (t + dt) % LEN; paint(); }
+      requestAnimationFrame(loop);
+    }
+    const seek = e => { const { x, w } = lane(), r = tl.getBoundingClientRect(); t = Math.max(0, Math.min(LEN - .01, (e.clientX - r.left - x) / w * LEN)); paint(); };
+    tl.addEventListener('pointerdown', e => { if (e.target.closest('.clip')) return; dragging = true; tl.setPointerCapture(e.pointerId); seek(e); });
+    tl.addEventListener('pointermove', e => { if (dragging) seek(e); });
+    tl.addEventListener('pointerup', () => { dragging = false; });
+    clips.forEach(c => c.addEventListener('click', () => { t = +c.dataset.i * LEN / 4 + .01; paint(); }));
+    const setPlay = p => { playing = p; playBtn.innerHTML = `<svg class="i"><use href="#i-${p ? 'pause' : 'play'}"/></svg>`; };
+    playBtn.addEventListener('click', () => setPlay(!playing)); setPlay(playing);
+    new IntersectionObserver(es => { visible = es[0].isIntersecting; }, { threshold: .25 }).observe($('#suite'));
+    addEventListener('resize', paint); paint(); requestAnimationFrame(loop);
+  })();
+
+  /* end credits roll */
+  (() => {
+    const roll = $('#roll'), wrapR = roll && roll.parentElement; if (!roll) return;
+    let y = 0, on = false, last = performance.now();
+    const startY = () => wrapR.offsetHeight * .62; y = startY(); // the title is already on screen when you arrive
+    const step = now => { const dt = Math.min(.1, (now - last) / 1000); last = now;
+      if (on) { y += dt * 42; const H = roll.offsetHeight + wrapR.offsetHeight; if (y > H) y = 0; roll.style.transform = `translateY(${-y}px)`; }
+      requestAnimationFrame(step); };
+    if (reduce) { roll.style.position = 'static'; wrapR.style.height = 'auto'; wrapR.style.maskImage = 'none'; return; }
+    new IntersectionObserver(es => { on = es[0].isIntersecting; }, { threshold: .15 }).observe(wrapR);
+    requestAnimationFrame(step);
+    addEventListener('load', () => { if (typeof FESTS !== 'undefined') $('#crFest').textContent = FESTS.length + ' festivals'; });
+  })();
 
   /* share demo */
   const AREAS = [['story', 'Script and story'], ['shots', 'Shots and storyboards'], ['schedule', 'Schedule'], ['money', 'Budget and money'], ['people', 'Cast and crew'], ['kit', 'Equipment']];
