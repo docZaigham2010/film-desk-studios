@@ -363,10 +363,508 @@ Los Angeles Latino International Film Festival|Los Angeles|US|3|F S D|N|10-01|||
 DC Shorts|Washington|US|4|S|N|09-12|||||?|-|~|
 BendFilm Festival|Bend|US|4|F S D|N|10-10|||||?|?|~|
 Mountainfilm|Telluride|US|3|F S D|N|05-22|||||?|?|~|
-Chicago International Children's Film Festival|Chicago|US|3|F S A K|N|11-01|||||?|?|~|KIDS`;
+Chicago International Children's Film Festival|Chicago|US|3|F S A K|N|11-01|||||?|?|~|KIDS
+Dharamshala International Film Festival Shorts Lab|Dharamshala|IN|4|S|N|11-01|||||?|-|~|IN
+Mumbai Academy Moving Image Shorts (MAMI Dimensions)|Mumbai|IN|3|S|C|10-20|||||?|-|~|IN
+Habitat Film Festival|New Delhi|IN|4|F S D|N|05-20|||||?|?|~|IN
+International Documentary and Short Film Festival of Kerala|Thiruvananthapuram|IN|3|D S A|N|07-26|||||?|?|~|IN
+Kolkata International Children's Film Festival|Kolkata|IN|4|F S K|N|11-14|||||?|?|~|IN KIDS
+Chalachitram Short Film Festival|Kochi|IN|4|S|N|09-10|||||?|-|~|IN
+Rajasthan International Film Festival|Jaipur|IN|4|F S D|N|03-25|||||?|?|~|IN
+Ladakh International Film Festival|Leh|IN|4|F S D|N|09-20|||||?|?|~|IN
+Pune Short Film Festival|Pune|IN|4|S|N|08-15|||||?|-|~|IN
+Hyderabad Bengali Film Festival|Hyderabad|IN|4|F S|N|10-05|||||?|?|~|IN
+Indian Film Festival of Melbourne Shorts|Melbourne|AU|3|S|N|08-15|||||?|-|~|IN SA
+Toronto International South Asian Film Festival|Toronto|CA|4|F S D|N|11-20|||||?|?|~|SA
+Indian Film Festival Stuttgart|Stuttgart|DE|3|F S D|C|07-17|||||?|?|~|IN
+Indian Film Festival The Hague|The Hague|NL|4|F S D|N|03-20|||||?|?|~|IN
+Bengaluru Short Film Festival|Bengaluru|IN|4|S|N|02-10|||||?|-|~|IN
+North East India Film Festival|Shillong|IN|4|F S D|N|11-28|||||?|?|~|IN
+Ahmedabad International Children's Film Festival|Ahmedabad|IN|4|S A K|N|10-10|||||?|-|~|IN KIDS
+Smita Patil Documentary and Short Film Festival|Pune|IN|4|D S|N|12-10|||||?|?|~|IN
+Nashik International Film Festival|Nashik|IN|4|F S|N|09-25|||||?|?|~|IN
+Kerala International Short Film Festival|Thrissur|IN|4|S|N|02-15|||||?|-|~|IN
+Pakistan International Film Festival|Karachi|PK|4|F S D|N|10-25|||||?|?|~|SA
+Islamabad Film Festival|Islamabad|PK|4|F S D|N|11-10|||||?|?|~|SA
+Chobi Mela Short Film Section|Dhaka|BD|4|S D|N|02-20|||||?|?|~|SA
+Dhaka International Short and Independent Film Festival|Dhaka|BD|4|S X|N|08-10|||||?|-|~|SA
+Kathmandu International Film Festival|Kathmandu|NP|4|F S D|N|04-10|||||?|?|~|SA
+Bhutan International Film Festival|Thimphu|BT|4|F S D|N|10-15|||||?|?|~|SA
+Maldives International Film Festival|Malé|MV|4|F S|N|11-01|||||?|?|~|SA
+Galle Literary and Film Week|Galle|LK|4|F S D|N|01-20|||||?|?|~|SA
+Shiraz International Short Film Festival|Shiraz|IR|4|S|N|09-15|||||?|-|~|
+Cinéma Vérité Tehran Documentary Festival|Tehran|IR|3|D|N|12-10|||||?|?|~|
+Isfahan International Festival of Films for Children|Isfahan|IR|4|F S A K|N|10-20|||||?|?|~|KIDS
+Baghdad International Film Festival|Baghdad|IQ|4|F S D|N|12-12|||||?|?|~|
+Erbil Film Festival|Erbil|IQ|4|F S D|N|11-05|||||?|?|~|
+Duhok International Film Festival|Duhok|IQ|4|F S D|N|09-20|||||?|?|~|
+Saudi Film Festival|Dhahran|SA|3|F S D|C|05-02|||||?|?|~|
+Qumra (Doha Film Institute)|Doha|QA|3|F|N|03-08|||||?|?|~|FIRST
+Kuwait Film Festival|Kuwait City|KW|4|F S D|N|11-20|||||?|?|~|
+Oman Film Festival|Muscat|OM|4|F S D|N|03-15|||||?|?|~|
+Bahrain Film Festival|Manama|BH|4|F S D|N|10-15|||||?|?|~|
+Dubai International Film Festival Shorts|Dubai|AE|3|S|C|12-07|||||?|-|~|
+Abu Dhabi Film Festival Shorts|Abu Dhabi|AE|4|S|N|10-25|||||?|-|~|
+Palestine Cinema Days|Ramallah|PS|4|F S D|N|10-14|||||?|?|~|
+Tripoli Film Festival|Tripoli|LB|4|F S D|N|04-20|||||?|?|~|
+Ayam Beirut Al Cinemaiya|Beirut|LB|4|F D|N|03-15|||||?|?|~|
+Adana Golden Boll Film Festival|Adana|TR|3|F S|C|09-25|||||?|?|~|
+Ankara International Film Festival|Ankara|TR|4|F S D|C|03-15|||||?|?|~|
+Bosphorus Film Festival|Istanbul|TR|4|F S|N|11-10|||||?|?|~|
+Documentarist Istanbul|Istanbul|TR|4|D|N|06-01|||||?|?|~|
+Cyprus International Film Festival|Nicosia|CY|4|F S D|N|10-10|||||?|?|~|
+Cyprus Film Days|Limassol|CY|4|F|C|04-10|||||?|?|~|
+Kinodiseea Bucharest|Bucharest|RO|4|F S A K|N|10-15|||||?|?|~|KIDS
+Astra Film Festival|Sibiu|RO|3|D|N|10-15|||||?|?|~|
+Anonimul International Film Festival|Danube Delta|RO|4|F S|N|08-10|||||?|?|~|
+Les Films de Cannes à Bucarest|Bucharest|RO|4|F|N|10-20|||||?|?|~|
+Bucharest International Experimental Film Festival|Bucharest|RO|4|X S|N|05-25|||||?|-|~|
+Cinedays Skopje|Skopje|MK|4|F S|N|11-15|||||?|?|~|
+Manaki Brothers Cinematography Festival|Bitola|MK|3|F D|N|09-25|||||?|?|~|
+Pula Film Festival|Pula|HR|3|F S|C|07-15|||||?|?|~|
+Liburnia Film Festival|Opatija|HR|4|D|N|08-25|||||?|?|~|
+Split Film Festival|Split|HR|4|F S X|N|09-15|||||?|?|~|
+Vukovar Film Festival|Vukovar|HR|4|F S|N|08-20|||||?|?|~|
+Herceg Novi Film Festival|Herceg Novi|ME|4|F S|N|08-01|||||?|?|~|
+Underhill Fest|Podgorica|ME|4|D|N|09-10|||||?|?|~|
+Beldocs|Belgrade|RS|3|D|N|05-08|||||?|?|~|
+Palić European Film Festival|Palić|RS|4|F|N|07-15|||||?|?|~|
+Kustendorf International Film and Music Festival|Drvengrad|RS|4|S St|N|01-15|||||?|-|~|STU
+Grossmann Fantastic Film Festival|Ljutomer|SI|4|F S|N|07-10|||||?|?|~|GENRE
+Isola Cinema|Izola|SI|4|F S|N|06-05|||||?|?|~|
+Festival of Slovenian Film|Portorož|SI|4|F S D|C|09-25|||||?|?|~|
+Bratislava International Film Festival|Bratislava|SK|3|F|C|11-10|||||?|?|~|FIRST
+Art Film Fest Košice|Košice|SK|3|F S D|N|06-15|||||?|?|~|
+One World Human Rights Documentary Festival|Prague|CZ|3|D|N|03-20|||||?|?|~|
+Febiofest Prague|Prague|CZ|3|F S|N|03-25|||||?|?|~|
+Anifilm Liberec|Liberec|CZ|3|A S F|N|05-05|||||?|?|~|
+Prague Short Film Festival|Prague|CZ|4|S|N|01-25|||||?|-|~|
+Ostrava Kamera Oko|Ostrava|CZ|4|F|N|09-20|||||?|?|~|
+Budapest International Documentary Festival|Budapest|HU|3|D|N|01-25|||||?|?|~|
+Budapest Short Film Festival (BuSho)|Budapest|HU|4|S|N|09-05|||||?|-|~|
+Verzió Human Rights Documentary Film Festival|Budapest|HU|4|D|N|11-10|||||?|?|~|
+Friss Hús Budapest International Short Film Festival|Budapest|HU|4|S A|N|03-20|||||?|-|~|
+Kecskemét Animation Film Festival|Kecskemét|HU|3|A S|N|06-15|||||?|-|~|
+Gdynia Film Festival|Gdynia|PL|3|F S|C|09-20|||||?|?|~|
+Off Camera Kraków|Kraków|PL|3|F|N|04-25|||||?|?|~|FIRST
+Millennium Docs Against Gravity|Warsaw|PL|3|D|N|05-10|||||?|?|~|
+Animator Poznań|Poznań|PL|3|A S|N|07-10|||||?|-|~|
+Short Waves Festival|Poznań|PL|4|S X|N|03-20|||||?|-|~|
+Polish Film Festival in America|Chicago|US|4|F S|N|11-05|||||?|?|~|
+Minsk Listapad|Minsk|BY|4|F S|N|11-05|||||?|?|~|
+Kyiv International Short Film Festival|Kyiv|UA|4|S|N|10-01|||||?|-|~|
+Docudays UA|Kyiv|UA|3|D|N|03-25|||||?|?|~|
+Pärnu Film Festival|Pärnu|EE|4|D|N|07-10|||||?|?|~|
+PÖFF Shorts|Tallinn|EE|3|S A|N|11-15|||||?|-|~|
+Riga International Short Film Festival 2ANNAS|Riga|LV|4|S|N|04-20|||||?|-|~|
+Lielais Kristaps|Riga|LV|4|F S D|C|11-01|||||?|?|~|
+Vilnius Short Film Festival|Vilnius|LT|4|S|N|01-15|||||?|-|~|
+Vilnius Documentary Film Festival|Vilnius|LT|4|D|N|10-15|||||?|?|~|
+Kaunas International Film Festival|Kaunas|LT|4|F|N|09-25|||||?|?|~|
+Nordisk Panorama|Malmö|SE|3|D S|N|09-20|||||?|?|~|
+Stockholm Short Film Festival|Stockholm|SE|4|S|N|06-10|||||?|-|~|
+Gothenburg Short Film Festival|Gothenburg|SE|4|S|N|02-01|||||?|-|~|
+Lund International Fantastic Film Festival|Lund|SE|4|F S|N|09-25|||||?|?|~|GENRE
+Umeå International Film Festival|Umeå|SE|4|F S|N|09-20|||||?|?|~|
+Copenhagen International Film Festival (CPH:PIX)|Copenhagen|DK|3|F|C|04-10|||||?|?|~|
+Aarhus Film Festival|Aarhus|DK|3|S|N|06-01|||||?|-|~|
+Buster Copenhagen International Film Festival for Children|Copenhagen|DK|4|F S K|N|09-10|||||?|?|~|KIDS
+Oslo International Film Festival|Oslo|NO|4|F S|N|11-15|||||?|?|~|
+Kosmorama Trondheim|Trondheim|NO|4|F S|N|03-10|||||?|?|~|
+Oslo Pix|Oslo|NO|4|F|N|06-05|||||?|?|~|
+Nordic Youth Film Festival Tromsø|Tromsø|NO|4|S St|N|06-10|||||?|-|~|STU
+Midnight Sun Film Festival|Sodankylä|FI|3|F|N|06-12|||||?|?|~|
+DocPoint Helsinki|Helsinki|FI|3|D|N|01-28|||||?|?|~|
+Espoo Ciné|Espoo|FI|4|F|N|08-20|||||?|?|~|
+Stockfish Film Festival|Reykjavík|IS|4|F S|N|04-05|||||?|?|~|
+Skjaldborg Documentary Festival|Patreksfjörður|IS|4|D|N|06-01|||||?|?|~|
+Northern Wave Film Festival|Rif|IS|4|S M|N|10-15|||||?|-|~|
+Kerry Film Festival|Killarney|IE|4|F S|N|10-20|||||?|?|~|
+Dublin Animation Film Festival|Dublin|IE|4|A S|N|11-20|||||?|-|~|
+Clones Film Festival|Clones|IE|4|F S|N|10-15|||||?|?|~|
+Fastnet Film Festival|Schull|IE|4|S|N|05-25|||||?|-|~|
+Foyle Film Festival|Derry|GB|4|F S A|N|11-15|||||?|?|~|BAFTA
+Cardiff International Film Festival|Cardiff|GB|4|F S D|N|10-01|||||?|?|~|
+Edinburgh Short Film Festival|Edinburgh|GB|4|S|N|10-25|||||?|-|~|
+Bath Film Festival|Bath|GB|4|F S|N|11-10|||||?|?|~|
+Sundance Film Festival London|London|GB|3|F|N|06-05|||||?|?|~|
+Bristol Radical Film Festival|Bristol|GB|4|F S D|N|10-20|||||?|?|~|
+Birmingham Film Festival|Birmingham|GB|4|F S D|N|11-20|||||?|?|~|
+Bolton Film Festival|Bolton|GB|4|S|N|09-25|||||?|-|~|BAFTA
+Kinoteka Polish Film Festival|London|GB|4|F|N|03-15|||||?|?|~|
+Manchester Animation Festival|Manchester|GB|3|A S F|N|11-15|||||?|?|~|BAFTA
+London Independent Film Festival|London|GB|4|F S|N|04-15|||||?|?|~|
+East End Film Festival|London|GB|4|F S D|N|06-25|||||?|?|~|
+Grimmfest|Manchester|GB|4|F S|N|10-05|||||?|?|~|GENRE
+FrightFest|London|GB|3|F S|N|08-25|||||?|?|~|GENRE
+Hebden Bridge Film Festival|Hebden Bridge|GB|4|F S|N|03-10|||||?|?|~|
+Norwich Film Festival|Norwich|GB|4|S|N|11-10|||||?|-|~|BAFTA
+Liverpool Film Festival|Liverpool|GB|4|F S|N|10-10|||||?|?|~|
+Deauville American Film Festival|Deauville|FR|2|F S|N|09-05|||||?|?|~|
+Biarritz Latin American Film Festival|Biarritz|FR|3|F S D|N|09-25|||||?|?|~|
+Arras Film Festival|Arras|FR|4|F|N|11-08|||||?|?|~|
+Annonay Premiers Films|Annonay|FR|4|F|N|02-05|||||?|?|~|FIRST
+Festival de Cinéma de Douarnenez|Douarnenez|FR|4|F S D|N|08-20|||||?|?|~|
+Festival du Film Court en Plein Air de Grenoble|Grenoble|FR|4|S|N|07-01|||||?|-|~|
+Côté Court Pantin|Pantin|FR|4|S X|N|06-15|||||?|-|~|
+Lille International Short Film Festival|Lille|FR|4|S|N|05-10|||||?|-|~|
+Festival International du Court Métrage de Lille|Lille|FR|4|S|N|10-10|||||?|-|~|
+Festival Lumière Lyon|Lyon|FR|3|F|N|10-14|||||?|?|~|
+Cinémed Montpellier|Montpellier|FR|3|F S D|N|10-20|||||?|?|~|
+Festival des Films du Monde Montréal|Montréal|CA|4|F S|N|08-25|||||?|?|~|
+Festival International du Film d'Amiens|Amiens|FR|4|F S|N|11-15|||||?|?|~|
+Festival Premiers Plans Courts|Angers|FR|4|S St|N|01-20|||||?|-|~|STU
+Etrange Festival|Paris|FR|4|F S|N|09-05|||||?|?|~|GENRE
+Champs-Élysées Film Festival|Paris|FR|4|F S|N|06-15|||||?|?|~|
+Festival du Film Francophone d'Angoulême|Angoulême|FR|3|F|N|08-25|||||?|?|~|
+La Rochelle International Film Festival|La Rochelle|FR|3|F|N|07-01|||||?|?|~|
+Festival des Arcs Shorts|Bourg-Saint-Maurice|FR|4|S|N|12-15|||||?|-|~|
+Mecal Barcelona Short Film Festival|Barcelona|ES|3|S A|N|04-15|||||?|-|~|
+L'Alternativa Barcelona|Barcelona|ES|4|F S X|N|11-15|||||?|?|~|
+Alcine Alcalá de Henares|Alcalá de Henares|ES|3|S|N|11-08|||||?|-|~|
+Medina del Campo Film Week|Medina del Campo|ES|4|S|N|03-10|||||?|-|~|
+Festival de Cine de Madrid|Madrid|ES|4|F S|N|06-20|||||?|?|~|
+Atlántida Film Fest|Palma|ES|4|F|N|07-25|||||?|?|~|
+Animac Lleida|Lleida|ES|4|A S|N|02-25|||||?|-|~|
+Las Palmas International Film Festival|Las Palmas|ES|4|F S|N|04-20|||||?|?|~|
+Festival de Cine Europeo de Lanzarote|Lanzarote|ES|4|F S|N|05-15|||||?|?|~|
+Curtas Vila do Conde Kino|Vila do Conde|PT|4|S|N|07-15|||||?|-|~|
+Porto/Post/Doc|Porto|PT|3|D|N|11-25|||||?|?|~|
+Caminhos do Cinema Português|Coimbra|PT|4|F S|C|11-20|||||?|?|~|
+Monstra Lisbon Animated Film Festival|Lisbon|PT|3|A S F|N|03-15|||||?|?|~|
+MOTELx Lisbon|Lisbon|PT|4|F S|N|09-10|||||?|?|~|GENRE
+Corti a Ponte Short Film Festival|Ponte nelle Alpi|IT|4|S|N|09-15|||||?|-|~|
+Bergamo Film Meeting|Bergamo|IT|4|F|N|03-10|||||?|?|~|
+Bif&st Bari|Bari|IT|4|F|N|03-25|||||?|?|~|
+Lucca Film Festival|Lucca|IT|4|F S|N|09-25|||||?|?|~|
+Sardinia Film Festival|Sassari|IT|4|S|N|06-25|||||?|-|~|
+Ischia Film Festival|Ischia|IT|4|F S D|N|06-28|||||?|?|~|
+Taormina Film Festival|Taormina|IT|4|F|N|07-10|||||?|?|~|
+Udine Far East Film Festival|Udine|IT|3|F|C|04-25|||||?|?|~|
+Bolzano Film Festival|Bolzano|IT|4|F S D|N|04-10|||||?|?|~|
+Milano Film Festival|Milan|IT|4|F S|N|10-05|||||?|?|~|
+Visioni dal Mondo|Milan|IT|4|D|N|09-15|||||?|?|~|
+Euganea Film Festival|Este|IT|4|S A|N|06-25|||||?|-|~|
+Cortinametraggio|Cortina d'Ampezzo|IT|4|S|N|03-20|||||?|-|~|
+Alice nella Città|Rome|IT|3|F S K|N|10-20|||||?|?|~|KIDS
+Shorts International Film Festival Trieste|Trieste|IT|4|S|N|07-01|||||?|-|~|
+Linz Crossing Europe Shorts|Linz|AT|4|S|N|04-30|||||?|-|~|
+Diagonale Graz|Graz|AT|3|F S D|C|04-01|||||?|?|~|
+Tricky Women|Vienna|AT|4|A S|N|03-10|||||?|-|~|WMN
+Salzburg Dokumentarfilm Festival|Salzburg|AT|4|D|N|10-10|||||?|?|~|
+Innsbruck International Film Festival|Innsbruck|AT|4|F S D|N|06-01|||||?|?|~|
+Kurzfilm Festival Hamburg Mo&Friese|Hamburg|DE|4|S K|N|06-05|||||?|-|~|KIDS
+Exground Filmfest|Wiesbaden|DE|4|F S|N|11-15|||||?|?|~|
+Filmfestival Max Ophüls Shorts|Saarbrücken|DE|4|S|C|01-20|||||?|-|~|FIRST
+Kassel Documentary Film and Video Festival|Kassel|DE|4|D X|N|11-15|||||?|?|~|
+Duisburger Filmwoche|Duisburg|DE|4|D|C|11-05|||||?|?|~|
+Biberacher Filmfestspiele|Biberach|DE|4|F S|N|11-01|||||?|?|~|
+Braunschweig International Film Festival|Braunschweig|DE|4|F|N|11-05|||||?|?|~|
+Achtung Berlin|Berlin|DE|4|F S D|C|04-20|||||?|?|~|
+Unlimited Cologne European Short Film Festival|Cologne|DE|4|S|N|11-20|||||?|-|~|
+Lichter Filmfest Frankfurt|Frankfurt|DE|4|F S|N|04-15|||||?|?|~|
+DOK.fest München|Munich|DE|3|D|N|05-05|||||?|?|~|
+Fünf Seen Filmfestival|Starnberg|DE|4|F|N|08-20|||||?|?|~|
+Regensburg Short Film Week|Regensburg|DE|4|S|N|03-15|||||?|-|~|
+Zürich Pink Apple|Zürich|CH|4|F S|N|04-30|||||?|?|~|LGBT
+Solothurn Film Festival|Solothurn|CH|3|F S D|C|01-20|||||?|?|~|
+Geneva International Film Festival|Geneva|CH|4|F V|N|11-05|||||?|?|~|
+Black Movie Geneva|Geneva|CH|4|F|N|01-20|||||?|?|~|
+Shnit Worldwide Shortfilmfestival|Bern|CH|4|S|N|10-05|||||?|-|~|
+Bildrausch Basel|Basel|CH|4|F|N|06-15|||||?|?|~|
+Kortfilmfestival Leuven Kids|Leuven|BE|4|S K|N|12-05|||||?|-|~|KIDS
+Mons International Love Film Festival|Mons|BE|4|F|N|03-01|||||?|?|~|
+Namur Francophone Film Festival|Namur|BE|3|F S|N|10-01|||||?|?|~|
+Ostend Film Festival|Ostend|BE|4|F|N|09-10|||||?|?|~|
+Netherlands Film Festival|Utrecht|NL|3|F S D|C|09-25|||||?|?|~|
+Movies that Matter|The Hague|NL|4|F D|N|03-25|||||?|?|~|
+Imagine Amsterdam Fantastic Film Festival|Amsterdam|NL|4|F S|N|04-15|||||?|?|~|GENRE
+Shortcutz Amsterdam|Amsterdam|NL|4|S|N|01-15|||||?|-|~|
+Kaboom Animation Festival|Amsterdam|NL|4|A S|N|03-20|||||?|-|~|
+Luxembourg Discovery Zone|Luxembourg|LU|4|F|N|03-05|||||?|?|~|
+Thessaloniki Short Film Festival (Psarou)|Thessaloniki|GR|4|S|N|06-15|||||?|-|~|
+Athens International Film Festival|Athens|GR|3|F S|N|09-25|||||?|?|~|
+Chania Film Festival|Chania|GR|4|F S|N|09-15|||||?|?|~|
+Tirana International Film Festival|Tirana|AL|4|F S|N|11-20|||||?|?|~|
+Prishtina International Film Festival|Pristina|XK|4|F S|N|09-20|||||?|?|~|
+Mostar Film Festival|Mostar|BA|4|F S D|N|10-15|||||?|?|~|
+Sofia Animation Film Festival (Golden Kuker)|Sofia|BG|4|A S|N|09-25|||||?|-|~|
+In The Palace Short Film Festival|Balchik|BG|4|S|N|06-25|||||?|-|~|
+Silver Lake International Film Festival|Bucharest|RO|4|S|N|09-15|||||?|-|~|
+Kazan International Muslim Film Festival|Kazan|RU|4|F S D|N|09-05|||||?|?|~|
+Almaty Film Festival|Almaty|KZ|4|F S|N|09-15|||||?|?|~|
+Eurasia International Film Festival|Almaty|KZ|4|F|N|09-20|||||?|?|~|
+Tashkent International Film Festival|Tashkent|UZ|4|F S|N|09-25|||||?|?|~|
+Bishkek International Film Festival|Bishkek|KG|4|F S D|N|10-15|||||?|?|~|
+Didor International Film Festival|Dushanbe|TJ|4|F S|N|10-20|||||?|?|~|
+Baku International Short Film Festival|Baku|AZ|4|S|N|11-10|||||?|-|~|
+Batumi International Art-House Film Festival|Batumi|GE|4|F S|N|09-20|||||?|?|~|
+Ulaanbaatar International Film Festival|Ulaanbaatar|MN|4|F S|N|09-25|||||?|?|~|
+Hainan Island International Film Festival|Sanya|CN|3|F|N|12-10|||||?|?|~|
+Xi'an Silk Road International Film Festival|Xi'an|CN|4|F|N|09-20|||||?|?|~|
+Changchun Film Festival|Changchun|CN|4|F|N|08-25|||||?|?|~|
+Guangzhou International Documentary Film Festival|Guangzhou|CN|3|D|N|12-05|||||?|?|~|
+Hong Kong Asian Film Festival|Hong Kong|HK|4|F|N|10-15|||||?|?|~|
+Fresh Wave International Short Film Festival|Hong Kong|HK|4|S St|N|12-01|||||?|-|~|STU
+Ifva Awards|Hong Kong|HK|4|S A X|N|03-25|||||?|-|~|
+Macao International Film Festival|Macau|MO|4|F S|N|12-05|||||?|?|~|
+Taipei Golden Horse Fantastic Film Festival|Taipei|TW|4|F|N|04-01|||||?|?|~|GENRE
+Women Make Waves Taiwan|Taipei|TW|4|F S D|N|10-15|||||?|?|~|WMN
+Seoul International Youth Film Festival|Seoul|KR|4|F S St K|N|08-20|||||?|?|~|KIDS
+Indie Forum Seoul|Seoul|KR|4|F S|C|11-05|||||?|?|~|
+Seoul Independent Film Festival|Seoul|KR|3|F S|C|11-30|||||?|?|~|
+Seoul International Animation Festival (SICAF)|Seoul|KR|4|A S|N|05-25|||||?|-|~|
+Ulju Mountain Film Festival|Ulsan|KR|4|F S D|N|09-25|||||?|?|~|
+Jecheon International Music and Film Festival|Jecheon|KR|4|F M D|N|08-10|||||?|?|~|
+Gangneung International Film Festival|Gangneung|KR|4|F S|N|10-25|||||?|?|~|
+Pia Film Festival|Tokyo|JP|4|F S|C|09-10|||||?|?|~|FIRST
+Tokyo International Short Film Festival|Tokyo|JP|4|S|N|06-10|||||?|-|~|
+Hiroshima International Animation Festival|Hiroshima|JP|3|A S|N|08-20|||||?|-|~|BI
+New Chitose Airport International Animation Festival|Sapporo|JP|4|A S|N|11-01|||||?|-|~|
+Image Forum Festival|Tokyo|JP|4|X S|N|10-01|||||?|-|~|
+Sapporo International Short Film Festival|Sapporo|JP|4|S|N|10-15|||||?|-|~|
+Kyoto International Film and Art Festival|Kyoto|JP|4|F S|N|10-15|||||?|?|~|
+Yubari International Fantastic Film Festival|Yubari|JP|4|F S|N|03-05|||||?|?|~|GENRE
+Okinawa International Movie Festival|Naha|JP|4|F S|N|04-20|||||?|?|~|
+World Film Carnival Singapore|Singapore|SG|4|F S|N|09-15|||||?|?|~|
+Singapore Short Film Awards|Singapore|SG|4|S|C|10-05|||||?|-|~|
+Asian Film Festival Barcelona|Barcelona|ES|4|F S|N|10-25|||||?|?|~|
+Bangkok ASEAN Film Festival|Bangkok|TH|4|F S|N|09-10|||||?|?|~|
+World Film Festival of Bangkok|Bangkok|TH|4|F|N|11-10|||||?|?|~|
+Chiang Mai Documentary Arts Festival|Chiang Mai|TH|4|D|N|12-10|||||?|?|~|
+Luang Prabang Film Festival|Luang Prabang|LA|4|F|N|12-05|||||?|?|~|
+Yangon Film School Wathann Film Festival|Yangon|MM|4|S D|N|09-10|||||?|?|~|
+Ho Chi Minh City International Film Festival|Ho Chi Minh City|VN|4|F S|N|04-10|||||?|?|~|
+Balinale International Film Festival|Bali|ID|4|F S|N|06-05|||||?|?|~|
+Festival Film Dokumenter Yogyakarta|Yogyakarta|ID|4|D|N|12-05|||||?|?|~|
+Freedom Film Festival|Kuala Lumpur|MY|4|D S|N|10-01|||||?|?|~|
+Malaysia Short Film Festival|Kuala Lumpur|MY|4|S|N|08-25|||||?|-|~|
+Cinema One Originals|Manila|PH|4|F|C|11-10|||||?|?|~|
+Pista ng Pelikulang Pilipino|Manila|PH|4|F|C|09-15|||||?|?|~|
+Sydney Underground Film Festival|Sydney|AU|4|F S X|N|09-15|||||?|?|~|
+Brisbane International Film Festival|Brisbane|AU|4|F S|N|10-05|||||?|?|~|
+Melbourne Documentary Film Festival|Melbourne|AU|4|D|N|07-01|||||?|?|~|
+Canberra Short Film Festival|Canberra|AU|4|S|N|09-20|||||?|-|~|
+Tropfest|Sydney|AU|3|S|W|12-05|||||?|-|~|
+Monster Fest|Melbourne|AU|4|F S|N|10-25|||||?|?|~|GENRE
+Hobart Film Festival|Hobart|AU|4|F S|N|11-10|||||?|?|~|
+CinefestOZ|Busselton|AU|4|F S|N|08-25|||||?|?|~|
+Darwin International Film Festival|Darwin|AU|4|F S|N|09-15|||||?|?|~|
+Show Me Shorts Kids|Auckland|NZ|4|S K|N|10-10|||||?|-|~|KIDS
+Wellington Underground Film Festival|Wellington|NZ|4|S X|N|11-10|||||?|-|~|
+Fiji Film Festival|Suva|FJ|4|F S|N|10-20|||||?|?|~|
+Hawaii Shorts Festival|Honolulu|US|4|S|N|04-15|||||?|-|~|
+Maoriland Film Festival|Ōtaki|NZ|4|F S D|N|03-20|||||?|?|~|
+Lagos International Film Festival|Lagos|NG|4|F S|N|10-15|||||?|?|~|
+Eko International Film Festival|Lagos|NG|4|F S D|N|11-01|||||?|?|~|
+Abuja International Film Festival|Abuja|NG|4|F S|N|10-25|||||?|?|~|
+Accra International Film Festival|Accra|GH|4|F S|N|09-25|||||?|?|~|
+Nairobi Film Festival|Nairobi|KE|4|F S|N|03-20|||||?|?|~|
+Lake International Pan African Film Festival|Kisumu|KE|4|F S D|N|11-01|||||?|?|~|
+Amakula Kampala International Film Festival|Kampala|UG|4|F S D|N|10-20|||||?|?|~|
+Ethiopia International Film Festival|Addis Ababa|ET|4|F S D|N|11-10|||||?|?|~|
+Rwanda Film Festival|Kigali|RW|4|F S D|N|07-15|||||?|?|~|
+Kenya International Film Festival|Nairobi|KE|4|F S D|N|10-15|||||?|?|~|
+Lusaka International Film Festival|Lusaka|ZM|4|F S|N|09-20|||||?|?|~|
+Silwerskerm Fees|Cape Town|ZA|4|F S|C|08-25|||||?|?|~|
+Shnit Cape Town|Cape Town|ZA|4|S|N|10-05|||||?|-|~|
+Out in Africa Film Festival|Johannesburg|ZA|4|F S|N|10-15|||||?|?|~|LGBT
+Rapid Lion Film Festival|Johannesburg|ZA|4|F S|N|03-10|||||?|?|~|
+Namibia Film Festival|Windhoek|NA|4|F S|N|11-10|||||?|?|~|
+Botswana International Film Festival|Gaborone|BW|4|F S|N|08-20|||||?|?|~|
+Mozambique Dockanema|Maputo|MZ|4|D|N|09-15|||||?|?|~|
+Festival International du Film de Dakar|Dakar|SN|4|F S|N|11-20|||||?|?|~|
+Festival Ecrans Noirs|Yaoundé|CM|4|F S D|N|07-10|||||?|?|~|
+Clap Ivoire|Abidjan|CI|4|S|N|09-10|||||?|-|~|
+Festival International du Film de Khouribga|Khouribga|MA|3|F|N|06-20|||||?|?|~|
+Tangier Mediterranean Short Film Festival|Tangier|MA|4|S|N|10-01|||||?|-|~|
+Tetouan Mediterranean Film Festival|Tetouan|MA|4|F S D|N|03-25|||||?|?|~|
+Festival International du Film d'Animation de Meknès|Meknès|MA|4|A S|N|03-15|||||?|-|~|
+Journées Cinématographiques de Béjaïa|Béjaïa|DZ|4|F S D|N|09-15|||||?|?|~|
+Festival International du Film d'Oran|Oran|DZ|4|F S|N|07-25|||||?|?|~|
+Alexandria Mediterranean Film Festival|Alexandria|EG|4|F S|N|10-05|||||?|?|~|
+Aswan International Women Film Festival|Aswan|EG|4|F S D|N|02-25|||||?|?|~|WMN
+Cairo International Film Festival for Children|Cairo|EG|4|F S A K|N|12-05|||||?|?|~|KIDS
+Cairo Short Film Days|Cairo|EG|4|S|N|04-15|||||?|-|~|
+Hammamet International Film Festival|Hammamet|TN|4|F S|N|07-20|||||?|?|~|
+Festival International du Film Amateur de Kélibia|Kélibia|TN|4|S St|N|08-15|||||?|-|~|STU
+Ventana Sur|Buenos Aires|AR|3|F|N|12-01|||||?|?|~|
+Festival Internacional de Cine Independiente de Buenos Aires Shorts|Buenos Aires|AR|4|S|N|04-15|||||?|-|~|
+Festival de Cine de Pinamar|Pinamar|AR|4|F|N|02-25|||||?|?|~|
+Festival Internacional de Cine de Cosquín|Cosquín|AR|4|F S|N|09-25|||||?|?|~|
+Festival Internacional de Cine de Montevideo Shorts|Montevideo|UY|4|S|N|04-10|||||?|-|~|
+Festival de Brasília do Cinema Brasileiro|Brasília|BR|3|F S|C|09-20|||||?|?|~|
+Mostra de Tiradentes|Tiradentes|BR|3|F S|C|01-25|||||?|?|~|
+Festival do Rio Shorts|Rio de Janeiro|BR|4|S|N|10-10|||||?|-|~|
+Curta Cinema Rio|Rio de Janeiro|BR|4|S|N|10-25|||||?|-|~|
+Mix Brasil Festival|São Paulo|BR|4|F S|N|11-15|||||?|?|~|LGBT
+Festival de Cinema de Vitória|Vitória|BR|4|F S|N|09-15|||||?|?|~|
+Festival Internacional de Cine de Viña del Mar|Viña del Mar|CL|4|F S|N|10-25|||||?|?|~|
+Festival de Cine de Lima Shorts|Lima|PE|4|S|N|08-08|||||?|-|~|
+Festival Internacional de Cine de Bogotá|Bogotá|CO|4|F S|N|10-10|||||?|?|~|
+Festival de Cine de Santa Fe de Antioquia|Santa Fe de Antioquia|CO|4|F S D|N|12-05|||||?|?|~|
+Muestra Internacional Documental de Bogotá|Bogotá|CO|4|D|N|10-20|||||?|?|~|
+Festival Internacional de Cine de Cali|Cali|CO|4|F S|N|11-05|||||?|?|~|
+Ecuador EDOC|Quito|EC|4|D|N|05-15|||||?|?|~|
+Festival de Cine de La Paz|La Paz|BO|4|F S|N|11-01|||||?|?|~|
+Festival Internacional de Cine de Paraguay|Asunción|PY|4|F S|N|10-01|||||?|?|~|
+Festival Internacional de Cine de Venezuela|Mérida|VE|4|F S|N|10-15|||||?|?|~|
+Global Film Festival Santo Domingo|Santo Domingo|DO|4|F S|N|11-10|||||?|?|~|
+Puerto Rico Queer Filmfest|San Juan|PR|4|F S|N|10-01|||||?|?|~|LGBT
+Trinidad and Tobago Film Festival|Port of Spain|TT|4|F S D|N|09-20|||||?|?|~|
+Jamaica Film Festival|Kingston|JM|4|F S|N|08-10|||||?|?|~|
+Ícaro Festival Internacional de Cine en Centroamérica|Guatemala City|GT|4|F S D|N|11-01|||||?|?|~|
+Festival Internacional de Cine de Morelia Shorts|Morelia|MX|4|S|C|10-25|||||?|-|~|
+Shorts México|Mexico City|MX|4|S|N|10-05|||||?|-|~|
+Festival Internacional de Cine de Los Cabos|Los Cabos|MX|4|F|N|11-10|||||?|?|~|
+Festival Internacional de Cine de Monterrey|Monterrey|MX|4|F S|N|08-20|||||?|?|~|
+DocsMX|Mexico City|MX|4|D|N|10-15|||||?|?|~|
+Feratum Film Fest|Tlalpujahua|MX|4|F S|N|10-25|||||?|?|~|GENRE
+Mórbido Fest|Mexico City|MX|4|F S|N|11-01|||||?|?|~|GENRE
+Festival de Cine de Oaxaca|Oaxaca|MX|4|F S|N|10-15|||||?|?|~|
+Toronto After Dark Film Festival|Toronto|CA|4|F S|N|10-15|||||?|?|~|GENRE
+Atlantic Film Festival Shorts|Halifax|CA|4|S|N|09-15|||||?|-|~|
+Ottawa International Film Festival|Ottawa|CA|4|F S|N|11-01|||||?|?|~|
+Victoria Film Festival|Victoria|CA|4|F S D|N|02-05|||||?|?|~|
+Saskatchewan Shorts|Regina|CA|4|S|N|05-10|||||?|-|~|
+Winnipeg Real to Reel|Winnipeg|CA|4|F S K|N|03-01|||||?|?|~|KIDS
+Vancouver Short Film Festival|Vancouver|CA|4|S|N|01-25|||||?|-|~|
+Reel Asian Shorts|Toronto|CA|4|S|N|11-10|||||?|-|~|
+Hot Docs Shorts|Toronto|CA|4|S D|C|04-25|||||?|?|~|
+Fantasia Shorts|Montréal|CA|4|S|N|07-20|||||?|-|~|GENRE
+Rendez-vous Québec Cinéma|Montréal|CA|4|F S|C|02-25|||||?|?|~|
+Festival international du cinéma francophone en Acadie|Moncton|CA|4|F S|N|09-20|||||?|?|~|
+Sudbury Cinéfest|Sudbury|CA|4|F S|N|09-15|||||?|?|~|
+Yorkton Film Festival|Yorkton|CA|4|F S D|C|05-25|||||?|?|~|
+Austin Film Festival Shorts|Austin|US|4|S|N|10-25|||||?|-|~|
+Portland Film Festival|Portland|US|4|F S|N|10-10|||||?|?|~|
+Port Townsend Film Festival|Port Townsend|US|4|F S|N|09-20|||||?|?|~|
+Sidewalk Shorts|Birmingham|US|4|S|N|08-25|||||?|-|~|
+Twin Cities Film Fest|Minneapolis|US|4|F S|N|10-20|||||?|?|~|
+Kansas City FilmFest|Kansas City|US|4|F S|N|04-10|||||?|?|~|
+Omaha Film Festival|Omaha|US|4|F S|N|03-05|||||?|?|~|
+Boulder International Film Festival|Boulder|US|4|F S D|N|02-28|||||?|?|~|
+Crested Butte Film Festival|Crested Butte|US|4|F S D|N|09-25|||||?|?|~|
+Salt Lake City Film Festival|Salt Lake City|US|4|F S|N|08-15|||||?|?|~|
+Phoenix Film Festival|Phoenix|US|4|F S|N|04-05|||||?|?|~|
+Albuquerque Film and Music Experience|Albuquerque|US|4|F S M|N|06-01|||||?|?|~|
+Santa Fe International Film Festival|Santa Fe|US|4|F S|N|10-15|||||?|?|~|
+San Diego International Film Festival|San Diego|US|4|F S|N|10-15|||||?|?|~|
+Sonoma International Film Festival|Sonoma|US|4|F S|N|03-25|||||?|?|~|
+Napa Valley Film Festival|Napa|US|4|F S|N|11-10|||||?|?|~|
+Mammoth Lakes Film Festival|Mammoth Lakes|US|4|F S|N|05-25|||||?|?|~|
+Catalina Film Festival|Avalon|US|4|F S|N|09-25|||||?|?|~|
+Burbank International Film Festival|Burbank|US|4|F S|N|09-10|||||?|?|~|
+Hollywood Film Festival|Los Angeles|US|4|F S|N|10-10|||||?|?|~|
+Los Angeles Asian Pacific Film Festival|Los Angeles|US|4|F S D|N|05-01|||||?|?|~|
+Los Angeles Film Festival Shorts|Los Angeles|US|4|S|N|09-25|||||?|-|~|
+Silicon Valley African Film Festival|San Jose|US|4|F S|N|10-05|||||?|?|~|
+DisOrient Asian American Film Festival|Eugene|US|4|F S D|N|04-20|||||?|?|~|
+Seattle Asian American Film Festival|Seattle|US|4|F S D|N|02-25|||||?|?|~|
+Anchorage International Film Festival|Anchorage|US|4|F S D|N|12-05|||||?|?|~|
+Big Muddy Film Festival|Carbondale|US|4|S X|N|02-25|||||?|-|~|
+Chicago Underground Film Festival|Chicago|US|4|F S X|N|05-10|||||?|?|~|
+Chicago Critics Film Festival|Chicago|US|4|F|N|05-15|||||?|?|~|
+Detroit Shetown Film Festival|Detroit|US|4|F S|N|11-10|||||?|?|~|
+Cleveland Shorts|Cleveland|US|4|S|N|04-01|||||?|-|~|
+Pittsburgh Shorts|Pittsburgh|US|4|S|N|11-05|||||?|-|~|
+Buffalo International Film Festival|Buffalo|US|4|F S|N|10-10|||||?|?|~|
+Rochester International Film Festival|Rochester|US|4|S|N|05-01|||||?|-|~|
+Woods Hole Film Festival|Woods Hole|US|4|F S|N|07-25|||||?|?|~|
+Martha's Vineyard Film Festival|Martha's Vineyard|US|4|F S|N|03-15|||||?|?|~|
+Maine International Film Festival|Waterville|US|4|F S|N|07-15|||||?|?|~|
+Vermont International Film Festival|Burlington|US|4|F S D|N|10-20|||||?|?|~|
+Boston Underground Film Festival|Boston|US|4|F S|N|03-25|||||?|?|~|GENRE
+New Hampshire Film Festival|Portsmouth|US|4|F S D|N|10-15|||||?|?|~|
+Hudson Valley Film Festival|Hudson Valley|US|4|F S|N|09-25|||||?|?|~|
+Lower East Side Film Festival|New York|US|4|S|N|06-15|||||?|-|~|
+Queens World Film Festival|New York|US|4|F S|N|03-15|||||?|?|~|
+Harlem International Film Festival|New York|US|4|F S|N|05-10|||||?|?|~|
+Bronx Independent Film Festival|New York|US|4|F S|N|10-10|||||?|?|~|
+Big Apple Film Festival|New York|US|4|F S|N|11-05|||||?|?|~|
+New York Shorts International Film Festival|New York|US|4|S|N|06-10|||||?|-|~|
+Asian American International Film Festival|New York|US|4|F S|N|07-25|||||?|?|~|
+Tribeca X|New York|US|4|S|N|06-10|||||?|-|~|
+Garden State Film Festival|Asbury Park|US|4|F S|N|03-25|||||?|?|~|
+Philadelphia Asian American Film Festival|Philadelphia|US|4|F S|N|11-10|||||?|?|~|
+Baltimore International Black Film Festival|Baltimore|US|4|F S|N|09-25|||||?|?|~|
+Maryland Film Festival|Baltimore|US|4|F S|N|05-01|||||?|?|~|
+Virginia Film Festival|Charlottesville|US|4|F S D|N|10-25|||||?|?|~|
+RiverRun International Film Festival|Winston-Salem|US|4|F S D|N|04-15|||||?|?|~|
+Charlotte Film Festival|Charlotte|US|4|F S|N|09-25|||||?|?|~|
+Charleston International Film Festival|Charleston|US|4|F S|N|04-25|||||?|?|~|
+Tallahassee Film Festival|Tallahassee|US|4|F S|N|04-05|||||?|?|~|
+Gasparilla International Film Festival|Tampa|US|4|F S|N|03-25|||||?|?|~|
+Fort Lauderdale International Film Festival|Fort Lauderdale|US|4|F S|N|11-05|||||?|?|~|
+Orlando Film Festival|Orlando|US|4|F S|N|10-20|||||?|?|~|
+Macon Film Festival|Macon|US|4|F S|N|07-20|||||?|?|~|
+Chattanooga Film Festival|Chattanooga|US|4|F S|N|06-20|||||?|?|~|GENRE
+Knoxville Film Festival|Knoxville|US|4|F S|N|09-25|||||?|?|~|
+Louisville's International Festival of Film|Louisville|US|4|F S|N|10-10|||||?|?|~|
+Indianapolis Heartland Shorts|Indianapolis|US|4|S|N|10-10|||||?|-|~|
+Columbus International Film and Video Festival|Columbus|US|4|F S D|N|11-10|||||?|?|~|
+Cincinnati Film Festival|Cincinnati|US|4|F S|N|09-20|||||?|?|~|
+Ozark Foothills FilmFest|Batesville|US|4|F S|N|04-01|||||?|?|~|
+Hot Springs Short Film Day|Hot Springs|US|4|S D|N|10-15|||||?|?|~|
+Little Rock Film Festival|Little Rock|US|4|F S|N|05-25|||||?|?|~|
+New Orleans Shorts Fest|New Orleans|US|4|S|N|10-15|||||?|-|~|
+Austin Asian American Film Festival|Austin|US|4|F S|N|11-10|||||?|?|~|
+San Antonio Film Festival|San Antonio|US|4|F S|N|08-01|||||?|?|~|
+Houston Asian Film Festival|Houston|US|4|F S|N|09-15|||||?|?|~|
+Oklahoma deadCenter Film Festival|Oklahoma City|US|4|F S|N|06-10|||||?|?|~|
+Tulsa American Film Festival|Tulsa|US|4|F S|N|10-25|||||?|?|~|
+Denver Shorts|Denver|US|4|S|N|11-01|||||?|-|~|
+Telluride MountainFilm Shorts|Telluride|US|4|S D|N|05-22|||||?|?|~|
+Sun Valley Film Festival|Sun Valley|US|4|F S|N|03-28|||||?|?|~|
+Missoula Big Sky Shorts|Missoula|US|4|S D|N|02-20|||||?|?|~|
+Spokane International Film Festival|Spokane|US|4|F S|N|02-10|||||?|?|~|
+Tacoma Film Festival|Tacoma|US|4|F S|N|10-05|||||?|?|~|
+Eugene International Film Festival|Eugene|US|4|F S|N|10-15|||||?|?|~|
+Women in Film Festival LA|Los Angeles|US|4|S|N|10-15|||||?|-|~|WMN
+Athena Film Festival|New York|US|4|F S D|N|03-05|||||?|?|~|WMN
+Seattle Queer Film Festival|Seattle|US|4|F S|N|10-15|||||?|?|~|LGBT
+Reeling Chicago LGBTQ+ Film Festival|Chicago|US|4|F S|N|09-20|||||?|?|~|LGBT
+Out on Film Atlanta|Atlanta|US|4|F S|N|09-25|||||?|?|~|LGBT
+Image+Nation Montréal|Montréal|CA|4|F S|N|11-20|||||?|?|~|LGBT
+Mardi Gras Film Festival|Sydney|AU|4|F S|N|02-20|||||?|?|~|LGBT
+Queer Lisboa|Lisbon|PT|4|F S|N|09-20|||||?|?|~|LGBT
+TLVFest|Tel Aviv|IL|4|F S|N|06-05|||||?|?|~|LGBT
+Mix Copenhagen|Copenhagen|DK|4|F S|N|10-20|||||?|?|~|LGBT
+Berlin Porn Film Festival Shorts|Berlin|DE|4|S X|N|10-25|||||?|-|~|LGBT
+New York International Children's Film Festival|New York|US|3|F S A K|N|03-01|||||?|?|~|KIDS OQS OQA
+TIFF Kids|Toronto|CA|4|F S K|N|04-10|||||?|?|~|KIDS
+Zlín Junior Shorts|Zlín|CZ|4|S K|N|05-30|||||?|-|~|KIDS
+Olympia International Film Festival for Children and Young People|Pyrgos|GR|4|F S K|N|12-05|||||?|?|~|KIDS
+Lucas International Festival of Films for Children|Frankfurt|DE|4|F S K|N|09-25|||||?|?|~|KIDS
+Kristiansand International Children's Film Festival|Kristiansand|NO|4|F S K|N|04-20|||||?|?|~|KIDS
+Visions du Réel Shorts|Nyon|CH|4|S D|I|04-10|||||?|?|~|
+Rhode Island Flickers Shorts|Providence|US|4|S|N|08-10|||||?|-|~|
+Raw Science Film Festival|Los Angeles|US|4|F S D|N|11-20|||||?|?|~|
+Wildscreen Festival|Bristol|GB|3|D S|N|10-15|||||?|?|~|
+Jackson Wild|Jackson|US|3|D S|N|09-25|||||?|?|~|
+International Wildlife Film Festival|Missoula|US|4|D S|N|04-15|||||?|?|~|
+CMS Vatavaran Environment and Wildlife Film Festival|New Delhi|IN|4|D S|N|11-15|||||?|?|~|IN
+Kendal Mountain Festival|Kendal|GB|4|D S|N|11-15|||||?|?|~|
+Trento Film Festival|Trento|IT|4|D F S|N|04-28|||||?|?|~|
+Ciclope Festival|Berlin|DE|4|S M|N|11-20|||||?|-|~|
+Camden Shorts|Camden|US|4|S M|N|05-15|||||?|-|~|
+Ciné-Musique Festival|Lausanne|CH|4|M S|N|09-15|||||?|-|~|
+MVF International Music Video Festival|Rome|IT|4|M|N|11-25|||||?|-|~|
+Bucharest Music Film Festival|Bucharest|RO|4|M D|N|06-15|||||?|?|~|
+Dance on Camera Festival|New York|US|4|S X|N|02-10|||||?|-|~|
+Cinedans Amsterdam|Amsterdam|NL|4|S X|N|12-05|||||?|-|~|
+Venice Immersive|Venice|IT|2|V|W|08-27|||||?|-|~|
+Tribeca Immersive|New York|US|3|V|W|06-04|||||?|-|~|
+NewImages Festival|Paris|FR|4|V|N|06-15|||||?|-|~|
+Kaohsiung VR Film Lab|Kaohsiung|TW|4|V|N|10-18|||||?|-|~|
+Tampere Student Shorts|Tampere|FI|4|S St|N|03-05|||||?|-|~|STU
+Fresh Film Fest Prague|Prague|CZ|4|S St|N|08-20|||||?|-|~|STU
+International Student Film Festival Hollywood|Los Angeles|US|4|S St|N|11-05|||||?|-|~|STU
+Busan Asian Short Film Festival Students|Busan|KR|4|S St|N|04-25|||||?|-|~|STU
+Film Bazaar Co-Production Market|Goa|IN|3|F|N|11-20|||||?|?|~|IN`;
 
-const COUNTRY = { PK: 'Pakistan', BD: 'Bangladesh', LK: 'Sri Lanka', NP: 'Nepal', IR: 'Iran', IL: 'Israel', JO: 'Jordan', LB: 'Lebanon', TR: 'Türkiye', AE: 'UAE', NG: 'Nigeria', KE: 'Kenya', GH: 'Ghana', ZW: 'Zimbabwe', UG: 'Uganda', RW: 'Rwanda', CL: 'Chile', PE: 'Peru', UY: 'Uruguay', CR: 'Costa Rica', PA: 'Panama', TH: 'Thailand', VN: 'Vietnam', KH: 'Cambodia', MY: 'Malaysia', GE: 'Georgia', AM: 'Armenia', SI: 'Slovenia', RS: 'Serbia', BG: 'Bulgaria', LT: 'Lithuania', LV: 'Latvia', IS: 'Iceland', NO: 'Norway', LU: 'Luxembourg', XK: 'Kosovo', FR: 'France', DE: 'Germany', IT: 'Italy', CH: 'Switzerland', CZ: 'Czechia', ES: 'Spain', NL: 'Netherlands', US: 'USA', CA: 'Canada', GB: 'UK', KR: 'South Korea', JP: 'Japan', CN: 'China', SA: 'Saudi Arabia', DK: 'Denmark', BA: 'Bosnia', EE: 'Estonia', GR: 'Greece', SE: 'Sweden', FI: 'Finland', PL: 'Poland', AT: 'Austria', EG: 'Egypt', MA: 'Morocco', MX: 'Mexico', AR: 'Argentina', BR: 'Brazil', HK: 'Hong Kong', TW: 'Taiwan', SG: 'Singapore', IN: 'India', AU: 'Australia', ZA: 'South Africa', BF: 'Burkina Faso', TN: 'Tunisia', IE: 'Ireland', UA: 'Ukraine', HR: 'Croatia', RO: 'Romania', PT: 'Portugal', BE: 'Belgium', CU: 'Cuba', CO: 'Colombia', ID: 'Indonesia', PH: 'Philippines', QA: 'Qatar', NZ: 'New Zealand', TZ: 'Tanzania' };
-const REGION = { Europe: 'FR DE IT CH CZ ES NL GB DK BA EE GR SE FI PL AT IE UA HR RO PT BE SI RS BG LT LV IS NO LU XK GE AM TR', 'North America': 'US CA MX CU', 'Latin America': 'MX AR BR CU CO CL PE UY CR PA', Asia: 'KR JP CN HK TW SG IN ID PH TH VN KH MY PK BD LK NP', 'India & South Asia': 'IN PK BD LK NP', 'Middle East & Africa': 'SA EG MA ZA BF TN QA TZ IR IL JO LB AE TR NG KE GH ZW UG RW', Oceania: 'AU NZ' };
+const COUNTRY = { BT: 'Bhutan', MV: 'Maldives', IQ: 'Iraq', KW: 'Kuwait', OM: 'Oman', BH: 'Bahrain', PS: 'Palestine', CY: 'Cyprus', MK: 'North Macedonia', ME: 'Montenegro', SK: 'Slovakia', HU: 'Hungary', BY: 'Belarus', AL: 'Albania', RU: 'Russia', KZ: 'Kazakhstan', UZ: 'Uzbekistan', KG: 'Kyrgyzstan', TJ: 'Tajikistan', AZ: 'Azerbaijan', MN: 'Mongolia', MO: 'Macau', LA: 'Laos', MM: 'Myanmar', FJ: 'Fiji', ET: 'Ethiopia', ZM: 'Zambia', NA: 'Namibia', BW: 'Botswana', MZ: 'Mozambique', SN: 'Senegal', CM: 'Cameroon', CI: "Côte d'Ivoire", DZ: 'Algeria', EC: 'Ecuador', BO: 'Bolivia', PY: 'Paraguay', VE: 'Venezuela', DO: 'Dominican Republic', PR: 'Puerto Rico', TT: 'Trinidad and Tobago', JM: 'Jamaica', GT: 'Guatemala', PK: 'Pakistan', BD: 'Bangladesh', LK: 'Sri Lanka', NP: 'Nepal', IR: 'Iran', IL: 'Israel', JO: 'Jordan', LB: 'Lebanon', TR: 'Türkiye', AE: 'UAE', NG: 'Nigeria', KE: 'Kenya', GH: 'Ghana', ZW: 'Zimbabwe', UG: 'Uganda', RW: 'Rwanda', CL: 'Chile', PE: 'Peru', UY: 'Uruguay', CR: 'Costa Rica', PA: 'Panama', TH: 'Thailand', VN: 'Vietnam', KH: 'Cambodia', MY: 'Malaysia', GE: 'Georgia', AM: 'Armenia', SI: 'Slovenia', RS: 'Serbia', BG: 'Bulgaria', LT: 'Lithuania', LV: 'Latvia', IS: 'Iceland', NO: 'Norway', LU: 'Luxembourg', XK: 'Kosovo', FR: 'France', DE: 'Germany', IT: 'Italy', CH: 'Switzerland', CZ: 'Czechia', ES: 'Spain', NL: 'Netherlands', US: 'USA', CA: 'Canada', GB: 'UK', KR: 'South Korea', JP: 'Japan', CN: 'China', SA: 'Saudi Arabia', DK: 'Denmark', BA: 'Bosnia', EE: 'Estonia', GR: 'Greece', SE: 'Sweden', FI: 'Finland', PL: 'Poland', AT: 'Austria', EG: 'Egypt', MA: 'Morocco', MX: 'Mexico', AR: 'Argentina', BR: 'Brazil', HK: 'Hong Kong', TW: 'Taiwan', SG: 'Singapore', IN: 'India', AU: 'Australia', ZA: 'South Africa', BF: 'Burkina Faso', TN: 'Tunisia', IE: 'Ireland', UA: 'Ukraine', HR: 'Croatia', RO: 'Romania', PT: 'Portugal', BE: 'Belgium', CU: 'Cuba', CO: 'Colombia', ID: 'Indonesia', PH: 'Philippines', QA: 'Qatar', NZ: 'New Zealand', TZ: 'Tanzania' };
+const REGION = { Europe: 'FR DE IT CH CZ ES NL GB DK BA EE GR SE FI PL AT IE UA HR RO PT BE SI RS BG LT LV IS NO LU XK GE AM TR CY MK ME SK HU BY AL RU', 'North America': 'US CA MX CU PR', 'Latin America': 'MX AR BR CU CO CL PE UY CR PA EC BO PY VE DO PR TT JM GT', Asia: 'KR JP CN HK TW SG IN ID PH TH VN KH MY PK BD LK NP BT MV KZ UZ KG TJ AZ MN MO LA MM', 'India & South Asia': 'IN PK BD LK NP BT MV', 'Middle East & Africa': 'SA EG MA ZA BF TN QA TZ IR IL JO LB AE TR NG KE GH ZW UG RW IQ KW OM BH PS ET ZM NA BW MZ SN CM CI DZ', Oceania: 'AU NZ FJ' };
 const regionOf = cc => Object.keys(REGION).filter(r => REGION[r].split(' ').includes(cc));
 const CATS = [['F', 'Feature'], ['S', 'Short'], ['D', 'Documentary'], ['A', 'Animation'], ['St', 'Student'], ['G', 'Genre'], ['X', 'Experimental'], ['M', 'Music video'], ['V', 'Immersive'], ['K', 'Kids']];
 const TIERS = { 1: 'Top tier', 2: 'Major', 3: 'Strong', 4: 'Emerging' };

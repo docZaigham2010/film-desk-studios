@@ -40,7 +40,7 @@ Production app for solo filmmakers. Live at https://film-desk.vercel.app. The la
 - `js/share.js`: share a film by email, area by area (script, shots, schedule, money, people, places, kit, shoot, wrap). Server RPCs `fd_share_set/del/list`, `fd_shared_list`, `fd_proj_get/patch/stamp` check every read and save. Shared films save only changed parts and refresh every 12 s. Also the owner-only Payments tab (Razorpay keys) and the backup guard that stops an older device copy wiping a newer account copy.
 - `js/stages.js`: the navigation. Six stops in film order (Home, Write, Plan, Team, Shoot, Release) as a slim rail on a computer and a bottom bar on a phone. Each stage has a board route `stage-<name>` with a card per tool (`TOOL_LINE` gives the one-line description). Tools show their stage siblings as tabs. Everything else (all films, settings, sharing, print, archive, backups, team sync, theme) is in the More sheet.
 - `console/index.html`: the Film Desk console for Auzaie OS owners (film-desk.vercel.app/console). Log in with an Auzaie OS username; owners are active `ax_members` with role `owner` (`fd_is_app_owner`). Server RPCs: `fd_admin_users`, `fd_admin_films`, `fd_admin_payments`, `fd_admin_set_plan`, `fd_admin_create_user` (makes or resets an account; can force a password change), `fd_admin_share`/`fd_admin_unshare`, `fd_pay_keys_*`. When the console runs on the Auzaie OS site it reuses the `ax-session` login and never refreshes it.
-- `js/fest-data.js`: the festival list (359 festivals) and date maths, shared by `js/festivals.js` and the landing page. A site of `~` means "search for it".
+- `js/fest-data.js`: the festival list (857 festivals in 127 countries; most new ones have a usual month and a search link, not exact deadlines) and date maths, shared by `js/festivals.js` and the landing page. A site of `~` means "search for it".
 - `js/studio.js`: brief, planner, AI film desk, Home, touch ripple, and the safety guard (strips script tags from shared data and blocks `javascript:` links).
 - Other files are per area: prepro, shoot, people, team, maps, scout, walkie, writer, festivals, market, print and others.
 
@@ -58,7 +58,7 @@ Production app for solo filmmakers. Live at https://film-desk.vercel.app. The la
 - Landing page (`index.html`): Newsreader light serif, warm light-table palette, claret `#9B3423`, grease-pencil red `#D2382A`. Instagram: https://www.instagram.com/filmdeskstudio/ . Landing concept: a contact sheet on a light table with a loupe and grease-pencil marks (circle, ticks, crosses), then an edit suite (program monitor + scrubbable timeline: Write, Plan, Shoot, Release), sharing demo, laurel wall, price tags, and end credits that roll into the sign-up. Do not mention Kashmir/Srinagar on the site. Footer says Powered by Auzaie (auzaie.com).
 
 ## Rules for every change
-- **Version bump.** When you change any JS or CSS, bump `?v=N` on every asset in `app.html` AND the `fd-vN` cache name in `sw.js`. Currently v=19 / fd-v19.
+- **Version bump.** When you change any JS or CSS, bump `?v=N` on every asset in `app.html` AND the `fd-vN` cache name in `sw.js`. Currently v=20 / fd-v20.
 - **Deploy** from the repo root: `npx --yes vercel deploy --prod --yes`. Add `--force` if new files 404.
 - **Security headers and CSP** are in `vercel.json`. Add any new outside host there or it will be blocked.
 - **Design:**
